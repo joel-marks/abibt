@@ -2,30 +2,20 @@
 /**
  * The site's one button treatment: outlined maroon, with a pale fill on hover.
  * The live site's arrow that slides in on hover is dropped (docs/plan.md §2).
- * With `href` it is a link; without, a <button> (the contact form's).
  */
 interface Props {
-  href?: string;
   type?: 'button' | 'submit';
   class?: string;
 }
 
-const { href, type = 'button', class: className } = Astro.props;
+const { type = 'button', class: className } = Astro.props;
 
 const button =
-  'inline-block rounded-sm border-[length:var(--size-button-border)] border-accent-soft px-5 py-1.5 text-button font-medium text-accent-soft no-underline transition-colors duration-[var(--duration-chrome)] hover:bg-accent-wash';
+  'inline-block rounded-sm border-[length:var(--size-button-border)] border-accent-soft px-5 py-1.5 text-button font-medium text-accent-soft transition-colors duration-[var(--duration-chrome)] hover:bg-accent-wash';
 ---
 
 <div class={className}>
-  {
-    href ? (
-      <a href={href} class={button}>
-        <slot />
-      </a>
-    ) : (
-      <button type={type} class:list={[button, 'cursor-pointer bg-transparent font-body']}>
-        <slot />
-      </button>
-    )
-  }
+  <button type={type} class:list={[button, 'cursor-pointer bg-transparent font-body']}>
+    <slot />
+  </button>
 </div>

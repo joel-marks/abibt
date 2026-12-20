@@ -7,7 +7,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Col from '../components/layout/Col.astro';
 import Row from '../components/layout/Row.astro';
 import Section from '../components/layout/Section.astro';
-import Button from '../components/content/Button.astro';
 import FeatureItem from '../components/content/FeatureItem.astro';
 import Hero from '../components/content/Hero.astro';
 import Prose from '../components/content/Prose.astro';
@@ -16,7 +15,7 @@ import TestimonialGrid from '../components/cards/TestimonialGrid.astro';
 import ContactForm, { type Field } from '../components/form/ContactForm.astro';
 
 import { images } from '../data/images';
-import { LINKEDIN_BUTTON_URL } from '../data/site';
+import { LINKEDIN_CONTACT_URL } from '../data/site';
 
 const shortTestimonials = [
   {
@@ -176,16 +175,15 @@ const services = [
         <Prose class="[--color-link:var(--color-link-on-sunken)]">
           <p>If you are interested in experiencing the benefits of coaching, I’d love to talk with you.</p>
           <p>I’m happy to offer a 30-60 minute FREE consultation, by phone, face to face or video chat, to help you make your decision.</p>
-          <p>Contact me using the form below or directly on <a href={LINKEDIN_BUTTON_URL}>LinkedIn</a>.</p>
+          <p>Contact me using the form below or directly on <a href={LINKEDIN_CONTACT_URL}>LinkedIn</a>.</p>
         </Prose>
-        <Button href={LINKEDIN_BUTTON_URL} class="mt-[var(--space-module)]">LinkedIn contact</Button>
         {/* Abi's own key, from docs/form-snippet.html (D35). */}
         <ContactForm
           formKey="osf_e0c809f4f8a7c780bba4c6672107e43b"
           serviceUrl="https://app.opensendform.com"
           fields={contactFields}
           submitLabel="Submit"
-          class="mt-[var(--space-module)]"
+          class="mt-[var(--space-field)]"
         />
       </Col>
     </Row>

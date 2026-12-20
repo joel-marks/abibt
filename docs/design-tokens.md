@@ -12,7 +12,7 @@ Names follow ss_homepage's `src/styles/tokens.css` wherever the role is the same
 | `#666666` | All body text, lists, testimonials | `--color-fg` |
 | `#333333` | Headings | `--color-heading` |
 | `#721c32` | Brand maroon: active nav, service icon rings, page ground below the footer | `--color-accent`, `--color-canvas` |
-| `#721c32` at 78% | "LinkedIn contact" text and border | `--color-accent-soft`, flattened to `#8e4b5c` (its colour on the grey section) |
+| `#721c32` at 78% | Outlined button text and border (the form's "Submit") | `--color-accent-soft`, flattened to `#8e4b5c` (its colour on the grey section) |
 | `#edb059` | Text link on Training | `--color-link`, darkened: see §2 |
 | black at 60% | Idle nav text | `--color-nav` |
 | `#f2f2f2` | "Let’s Talk" section | `--color-surface-sunken` |
@@ -98,7 +98,7 @@ The live sizes are the same at every width, and headings have a line height of 1
 | `--text-body` | 16px | 16px | 1.7 | Body; lists (1.63 live) use it too |
 | `--leading-quote` | 16px / 24px | n/a | 1.5 | Testimonials |
 | `--text-nav` | 15px desktop, 14px mobile panel | 15px | 1 | Nav |
-| `--text-button` | 20px / 34px | 20px | 1.7 | "LinkedIn contact" |
+| `--text-button` | 20px / 34px | 20px | 1.7 | Button ("Submit") |
 
 28px is the floor for hero titles so they stay "large text" for contrast.
 

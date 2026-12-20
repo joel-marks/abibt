@@ -14,7 +14,7 @@ Every section is a `Section` with `Container` inside it, so those two are not re
 | 2 | "Take a deep breath…", "Spacious, intentional living.", six paragraphs | white | `SectionHeading` ×2, `Prose` |
 | 3 | Five testimonials: two side by side, then three at full width | warm gradient | `TestimonialGrid` ×2 (2 columns, 1 column), `TestimonialCard` |
 | 4 | `#services`: four titled lists with ringed marks | white | `FeatureItem` ×4 in a 1/2/4-column grid, `ArrowCircle` |
-| 5 | `#contact`: "Let’s Talk" and round portrait; text and button | light grey | `Row`, `Col`, `SectionHeading`, `Image`, `Prose`, `Button` (and `ContactForm`, question 1) |
+| 5 | `#contact`: "Let’s Talk" and round portrait; text | light grey | `Row`, `Col`, `SectionHeading`, `Image`, `Prose` (and `ContactForm`, question 1; the button went, D37) |
 
 ### `/about/` (title "About Me | Abi Boughton-Thomas")
 
@@ -179,7 +179,7 @@ Keep steps 1 to 4 on one branch and merge once, so a half-built site is never pu
 Recommended: point DNS back at the old server until the build is merged. The WordPress site still works there, so this restores Abi's site (allow for the 4-hour DNS cache). If you would rather leave it, the build becomes urgent.
 
 **1. Add a contact form?**
-Recommended: yes, in "Let’s Talk", under the "LinkedIn contact" button. LinkedIn is the only way to reach Abi now, which shuts out anyone without an account. Reuse the OpenSendForm form with the reference's labels ("Name", "Email Address", "Message", "Submit") and no new heading. It needs a form key from you, Abi's approval of the new wording, and ideally a privacy notice.
+Recommended: yes, in "Let’s Talk", under the "LinkedIn contact" button (since removed, D37). LinkedIn is the only way to reach Abi now, which shuts out anyone without an account. Reuse the OpenSendForm form with the reference's labels ("Name", "Email Address", "Message", "Submit") and no new heading. It needs a form key from you, Abi's approval of the new wording, and ideally a privacy notice.
 
 **2. What goes in the empty footer?**
 Recommended: keep the dark bar and add one line, "© [year] Abi Boughton-Thomas", with the year automatic (D14). It is new visible text, so it needs approval. Your "web services Joel Marks" credit could follow it, as on ss_homepage. Without approval, the bar stays empty as it is now.
