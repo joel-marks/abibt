@@ -1,0 +1,105 @@
+---
+/**
+ * The nav list, shared by the desktop bar and the mobile panel.
+ *
+ * Active state is an exact path match and nothing else (CLAUDE.md D8).
+ * "Contact" links to an on-page anchor and is never marked (D17).
+ * Styling is driven entirely by `[aria-current]` below.
+ *
+ * An item with a `mark` shows those letters in a small rounded square instead
+ * of its label, which becomes the accessible name (D33).
+ */
+export interface NavItem {
+  label: string;
+  href: string;
+  mark?: string;
+}
+
+interface Props {
+  items: NavItem[];
+  currentPath: string;
+  layout: 'bar' | 'panel';
+}
+
+const { items, currentPath, layout } = Astro.props;
+
+/** Path part of an href, normalised to a trailing slash. */
+function pathOf(href: string): string {
+  const [path] = href.split('#');
+  if (!path) return currentPath;
+  return path.endsWith('/') ? path : `${path}/`;
+}
+
+const isActive = (href: string) => !href.includes('#') && pathOf(href) === currentPath;
+---
+
+<ul
+  class:list={[
+    'nav-list',
+    layout === 'bar' ? 'nav-list--bar' : 'nav-list--panel',
+    'm-0 list-none p-0',
+    layout === 'bar'
+      ? 'flex flex-wrap items-center justify-center gap-x-[var(--space-nav-x)]'
+      : 'flex flex-col gap-y-1',
+  ]}
+>
+  {
+    items.map((item) => (
+      <li>
+        <a
+          href={item.href}
+          aria-label={item.mark ? item.label : undefined}
+          aria-current={isActive(item.href) ? 'page' : undefined}
+          class:list={[
+            'nav-link',
+            'flex min-h-[var(--size-tap)] items-center whitespace-nowrap text-nav font-semibold',
+          ]}
+        >
+          {item.mark ? <span class="mark" aria-hidden="true">{item.mark}</span> : item.label}
+        </a>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  /* Underline always present, token-thickness, transparent until active (D8).
+   * Colour and underline share one transition, skipped under reduced motion
+   * via the token. */
+  .nav-link {
+    text-decoration-line: underline;
+    text-decoration-color: transparent;
+    text-decoration-thickness: var(--size-nav-underline);
+    text-underline-offset: var(--space-nav-underline-offset);
+    color: var(--nav-idle, var(--color-nav));
+    transition:
+      color var(--duration-chrome) var(--ease-chrome),
+      text-decoration-color var(--duration-chrome) var(--ease-chrome);
+  }
+
+  .nav-list--panel {
+    --nav-idle: var(--color-fg-mobile-nav);
+  }
+
+  .nav-link:hover {
+    color: var(--color-accent);
+  }
+
+  .nav-link[aria-current] {
+    color: var(--color-accent);
+    text-decoration-color: var(--color-accent);
+  }
+
+  .mark {
+    display: grid;
+    place-items: center;
+    width: var(--size-nav-mark);
+    height: var(--size-nav-mark);
+    border-radius: var(--radius-sm);
+    background-color: currentColor;
+    font-size: var(--text-nav-mark);
+    font-weight: var(--font-weight-bold);
+    /* The square takes the link's colour, so the letters need their own. */
+    -webkit-text-fill-color: var(--color-on-accent);
+  }
+</style>

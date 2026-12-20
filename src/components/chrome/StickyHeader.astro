@@ -1,0 +1,86 @@
+---
+/**
+ * The fixed chrome shell (CLAUDE.md D7, D9, D10, D15).
+ *
+ * The header is fixed and out of the page flow, so it lies over the hero photo
+ * and can shrink on scroll without moving the page. It is transparent at rest
+ * and near-white once scrolled. Pages that open without a hero leave room for
+ * it themselves (`paddingTop="header"` on Section).
+ *
+ * Also the one place the real nav height is known, so it publishes `--nav-h`,
+ * the height of the *scrolled* header, for every anchor's `scroll-margin-top`.
+ */
+---
+
+<site-header>
+  <header>
+    <slot />
+  </header>
+</site-header>
+
+<style>
+  site-header {
+    position: fixed;
+    inset-inline: 0;
+    top: 0;
+    z-index: 30;
+    display: block;
+    box-shadow: var(--shadow-nav);
+    transition:
+      background-color var(--duration-chrome) var(--ease-chrome),
+      box-shadow var(--duration-chrome) var(--ease-chrome);
+  }
+
+  site-header.is-scrolled {
+    /* Read by SiteHeader for the bar and the logo. */
+    --header-h: var(--size-header-compact);
+    --logo-h: var(--size-logo-h-compact);
+    background-color: var(--color-header-scrolled);
+    box-shadow: var(--shadow-nav-scrolled);
+  }
+
+  site-header.is-measuring,
+  site-header.is-measuring :global(*) {
+    transition: none !important;
+  }
+</style>
+
+<script>
+  class SiteHeaderElement extends HTMLElement {
+    connectedCallback() {
+      // The scrolled header's height, read without painting it: switch to the
+      // scrolled state with transitions off, measure, and switch back.
+      const measure = () => {
+        const scrolled = this.classList.contains('is-scrolled');
+        this.classList.add('is-measuring', 'is-scrolled');
+        document.documentElement.style.setProperty('--nav-h', `${this.offsetHeight}px`);
+        this.classList.toggle('is-scrolled', scrolled);
+        void this.offsetHeight;
+        this.classList.remove('is-measuring');
+      };
+
+      let queued = false;
+
+      const update = () => {
+        queued = false;
+        this.classList.toggle('is-scrolled', window.scrollY > 0);
+      };
+
+      const onScroll = () => {
+        if (queued) return;
+        queued = true;
+        requestAnimationFrame(update);
+      };
+
+      measure();
+      update();
+
+      window.addEventListener('resize', measure, { passive: true });
+      window.addEventListener('scroll', onScroll, { passive: true });
+    }
+  }
+
+  if (!customElements.get('site-header')) {
+    customElements.define('site-header', SiteHeaderElement);
+  }
+</script>

@@ -1,0 +1,49 @@
+---
+/**
+ * The header row: logo left, nav right. Below 981px the nav collapses to the
+ * contact link and a hamburger at the right-hand edge (CLAUDE.md D16).
+ *
+ * `--header-h` and `--logo-h` are set by StickyHeader once the page is scrolled.
+ */
+import { Image } from 'astro:assets';
+import logo from '../../assets/images/Abi-full-logo-600px.png';
+import Container from '../layout/Container.astro';
+import PrimaryNav, { type NavItem } from './PrimaryNav.astro';
+import MobileNav from './MobileNav.astro';
+import { CONTACT_PATH, SITE_NAME } from '../../data/site';
+
+interface Props {
+  nav: NavItem[];
+  currentPath: string;
+  menuLabel: string;
+}
+
+const { nav, currentPath, menuLabel } = Astro.props;
+---
+
+<Container width="wide">
+  <div class="bar flex items-center justify-between">
+    <a href="/" class="flex min-h-[var(--size-tap)] flex-none items-center">
+      <Image src={logo} alt={SITE_NAME} class="logo" loading="eager" />
+    </a>
+
+    <nav aria-label="Primary" class="hidden lg:block">
+      <PrimaryNav items={nav} currentPath={currentPath} layout="bar" />
+    </nav>
+
+    <MobileNav items={nav} currentPath={currentPath} label={menuLabel} barHref={CONTACT_PATH} />
+  </div>
+</Container>
+
+<style>
+  .bar {
+    height: var(--header-h, var(--size-header));
+    transition: height var(--duration-chrome) var(--ease-chrome);
+  }
+
+  .logo {
+    width: auto;
+    height: var(--logo-h, var(--size-logo-h));
+    transition: height var(--duration-chrome) var(--ease-chrome);
+  }
+</style>

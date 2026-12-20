@@ -1,0 +1,20 @@
+---
+/**
+ * The live site's dark bar, with a copyright line added (CLAUDE.md D14, D27).
+ * The line is the one piece of content the floating back-to-top button can
+ * reach, so below 981px the bar reserves the button's height (D13).
+ */
+import Container from '../layout/Container.astro';
+
+interface Props {
+  copyright: string;
+}
+
+const { copyright } = Astro.props;
+---
+
+<footer class="w-full bg-footer pt-2 pb-[calc(var(--space-float)*2+var(--size-float))] lg:pb-2">
+  <Container width="default">
+    <p class="m-0 text-center text-sm text-on-footer-muted">{copyright}</p>
+  </Container>
+</footer>
