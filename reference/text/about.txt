@@ -1,0 +1,31 @@
+a         	Home
+a         	About
+a         	Training
+a         	Contact
+span      	Select Page
+a         	Home
+a         	About
+a         	Training
+a         	Contact
+h1        	About Me
+p         	We are all capable of increasing the amount of peace, meaning and satisfaction in our lives – but sometimes we need support on our journey, someone to listen empathically and facilitate a dialogue that helps us find clarity, direction and build momentum. I have always been fascinated by research into resilience and happiness, evidenced-based ways to promote positive growth.  On my journey, I’ve also acquired some perspectives on the relationship between our thoughts, feelings and actions that have resulted in greater peace of mind with less striving. I’m fascinated by all our ways of knowing – what happens when we listen to our emotions, intuition, sensations.
+p         	Like many of us, I am constantly aware of the need to balance work, study, leisure and family life – my resilience and energy are shored up through a combination of organisation skills, mindfulness, exercise, nutrition, and knowing what I love to do and giving it time and space – reading, cooking, creating and lots of time in green spaces. Your answers to life challenges may be different – let’s explore them.
+h2        	Qualifications
+li        	MSc Applied Positive Psychology and Coaching Psychology
+li        	Solutions Academy Coach Supervisor
+li        	Advanced Certificate in Solution Focused Practice
+li        	Level 3 certificate in Solution Focused Practice
+li        	Fusion Certified Therapeutic Coach (FCTC) – Therapeutic Coaching Diploma, Master Trainer, & Mindfulness Based Mind Management Master Trainer
+li        	Clinical Anxiety Treatment Professional
+li        	Mindfulness and Meditation Teacher training
+li        	Certificate & Cert HE Integrative Counselling
+li        	Member of the BPS special coaching group & the UKASFP
+li        	EMCC Accredited Senior Practitioner
+li        	Insured and professionally supervised
+h3        	Pin It on Pinterest
+div       	Share This
+div       	Facebook
+div       	LinkedIn
+div       	Twitter
+div       	Pinterest
+div       	Like

@@ -1,0 +1,99 @@
+{
+ "rows": [
+  {
+   "url": "https://abiboughtonthomas.com/",
+   "slug": "home",
+   "inCrawl": true,
+   "inSitemap": true,
+   "crawlVia": [
+    "home:header",
+    "about:header",
+    "training:header",
+    "training:body"
+   ],
+   "sitemap": "https://abiboughtonthomas.com/sitemap_index.xml",
+   "status": 200,
+   "title": "Abi Boughton-Thomas | Solution Focused coaching and supervision"
+  },
+  {
+   "url": "https://abiboughtonthomas.com/about/",
+   "slug": "about",
+   "inCrawl": true,
+   "inSitemap": true,
+   "crawlVia": [
+    "home:header",
+    "about:header",
+    "about:body",
+    "training:header"
+   ],
+   "sitemap": "https://abiboughtonthomas.com/sitemap_index.xml",
+   "status": 200,
+   "title": "About Me | Abi Boughton-Thomas"
+  },
+  {
+   "url": "https://abiboughtonthomas.com/training/",
+   "slug": "training",
+   "inCrawl": true,
+   "inSitemap": true,
+   "crawlVia": [
+    "home:header",
+    "about:header",
+    "training:header",
+    "training:body"
+   ],
+   "sitemap": "https://abiboughtonthomas.com/sitemap_index.xml",
+   "status": 200,
+   "title": "Training | Abi Boughton-Thomas"
+  }
+ ],
+ "assets": {},
+ "external": {
+  "https://www.linkedin.com/in/abiboughtonthomas/": [
+   "home:header",
+   "about:header",
+   "training:header"
+  ],
+  "http://richardagnew.co.uk/": [
+   "home:body"
+  ],
+  "https://simplyorganise.co.uk/": [
+   "home:body"
+  ],
+  "https://linkedin.com/in/abiboughtonthomas/": [
+   "home:body"
+  ],
+  "http://www.pinterest.com/pin/create/button/?url=https://abiboughtonthomas.com/about/&media=https://abiboughtonthomas.com/wp-content/uploads/2019/01/Abi-full-logo-600px.png&description=About%20Me": [
+   "about:body"
+  ],
+  "http://www.pinterest.com/pin/create/button/?url=https://abiboughtonthomas.com/about/&media=https://abiboughtonthomas.com/wp-content/uploads/2024/06/SolutionsAcademyCertifiedCoachSupervisor.png&description=About%20Me": [
+   "about:body"
+  ],
+  "http://www.pinterest.com/pin/create/button/?url=https://abiboughtonthomas.com/about/&media=https://abiboughtonthomas.com/wp-content/uploads/2024/06/EMCC-accreditation-logo-EIA-colour-clear-background-SP.png&description=About%20Me": [
+   "about:body"
+  ],
+  "http://www.pinterest.com/pin/create/button/?url=https://abiboughtonthomas.com/about/&media=https://abiboughtonthomas.com/wp-content/uploads/2018/12/Profile.jpg&description=About%20Me": [
+   "about:body"
+  ],
+  "http://www.facebook.com/sharer.php?u=https%3A%2F%2Fabiboughtonthomas.com%2Fabout%2F&t=About%20Me": [
+   "about:body"
+  ],
+  "http://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fabiboughtonthomas.com%2Fabout%2F&title=About%20Me": [
+   "about:body"
+  ],
+  "http://twitter.com/share?text=About%20Me&url=https%3A%2F%2Fabiboughtonthomas.com%2Fabout%2F": [
+   "about:body"
+  ],
+  "http://www.pinterest.com/pin/create/button/?url=https://abiboughtonthomas.com/training/&media=https://abiboughtonthomas.com/wp-content/uploads/2019/01/Abi-full-logo-600px.png&description=Training": [
+   "training:body"
+  ],
+  "http://www.facebook.com/sharer.php?u=https%3A%2F%2Fabiboughtonthomas.com%2Ftraining%2F&t=Training": [
+   "training:body"
+  ],
+  "http://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fabiboughtonthomas.com%2Ftraining%2F&title=Training": [
+   "training:body"
+  ],
+  "http://twitter.com/share?text=Training&url=https%3A%2F%2Fabiboughtonthomas.com%2Ftraining%2F": [
+   "training:body"
+  ]
+ }
+}

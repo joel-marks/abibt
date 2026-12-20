@@ -1,0 +1,157 @@
+[
+ {
+  "tag": "a",
+  "path": "div[1]/header[1]/div[1]/div[2]/nav[1]/ul[1]/li[1]/a[1]/#text",
+  "text": "Home"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/header[1]/div[1]/div[2]/nav[1]/ul[1]/li[2]/a[1]/#text",
+  "text": "About"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/header[1]/div[1]/div[2]/nav[1]/ul[1]/li[3]/a[1]/#text",
+  "text": "Training"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/header[1]/div[1]/div[2]/nav[1]/ul[1]/li[4]/a[1]/#text",
+  "text": "Contact"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/header[1]/div[1]/div[2]/div[1]/div[1]/span[1]/#text",
+  "text": "Select Page"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/header[1]/div[1]/div[2]/div[1]/div[1]/ul[1]/li[1]/a[1]/#text",
+  "text": "Home"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/header[1]/div[1]/div[2]/div[1]/div[1]/ul[1]/li[2]/a[1]/#text",
+  "text": "About"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/header[1]/div[1]/div[2]/div[1]/div[1]/ul[1]/li[3]/a[1]/#text",
+  "text": "Training"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/header[1]/div[1]/div[2]/div[1]/div[1]/ul[1]/li[4]/a[1]/#text",
+  "text": "Contact"
+ },
+ {
+  "tag": "h1",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/#text",
+  "text": "About Me"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/#text",
+  "text": "We are all capable of increasing the amount of peace, meaning and satisfaction in our lives – but sometimes we need support on our journey, someone to listen empathically and facilitate a dialogue that helps us find clarity, direction and build momentum. I have always been fascinated by research into resilience and happiness, evidenced-based ways to promote positive growth.  On my journey, I’ve also acquired some perspectives on the relationship between our thoughts, feelings and actions that have resulted in greater peace of mind with less striving. I’m fascinated by all our ways of knowing – what happens when we listen to our emotions, intuition, sensations."
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[2]/#text",
+  "text": "Like many of us, I am constantly aware of the need to balance work, study, leisure and family life – my resilience and energy are shored up through a combination of organisation skills, mindfulness, exercise, nutrition, and knowing what I love to do and giving it time and space – reading, cooking, creating and lots of time in green spaces. Your answers to life challenges may be different – let’s explore them."
+ },
+ {
+  "tag": "h2",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/h2[1]/#text",
+  "text": "Qualifications"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/ul[1]/li[1]/#text",
+  "text": "MSc Applied Positive Psychology and Coaching Psychology"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/ul[1]/li[2]/#text",
+  "text": "Solutions Academy Coach Supervisor"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/ul[1]/li[3]/#text",
+  "text": "Advanced Certificate in Solution Focused Practice"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/ul[1]/li[4]/#text",
+  "text": "Level 3 certificate in Solution Focused Practice"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/ul[1]/li[5]/#text",
+  "text": "Fusion Certified Therapeutic Coach (FCTC) – Therapeutic Coaching Diploma, Master Trainer, & Mindfulness Based Mind Management Master Trainer"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/ul[1]/li[6]/#text",
+  "text": "Clinical Anxiety Treatment Professional"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/ul[1]/li[7]/#text",
+  "text": "Mindfulness and Meditation Teacher training"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/ul[1]/li[8]/#text",
+  "text": "Certificate & Cert HE Integrative Counselling"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/ul[1]/li[9]/#text",
+  "text": "Member of the BPS special coaching group & the UKASFP"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/ul[1]/li[10]/#text",
+  "text": "EMCC Accredited Senior Practitioner"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/ul[1]/li[11]/#text",
+  "text": "Insured and professionally supervised"
+ },
+ {
+  "tag": "h3",
+  "path": "div[2]/div[1]/div[1]/h3[1]/#text",
+  "text": "Pin It on Pinterest"
+ },
+ {
+  "tag": "div",
+  "path": "div[5]/div[1]/#text",
+  "text": "Share This"
+ },
+ {
+  "tag": "div",
+  "path": "div[5]/div[2]/ul[1]/li[1]/a[1]/div[1]/div[1]/#text",
+  "text": "Facebook"
+ },
+ {
+  "tag": "div",
+  "path": "div[5]/div[2]/ul[1]/li[2]/a[1]/div[1]/div[1]/#text",
+  "text": "LinkedIn"
+ },
+ {
+  "tag": "div",
+  "path": "div[5]/div[2]/ul[1]/li[3]/a[1]/div[1]/div[1]/#text",
+  "text": "Twitter"
+ },
+ {
+  "tag": "div",
+  "path": "div[5]/div[2]/ul[1]/li[4]/a[1]/div[1]/div[1]/#text",
+  "text": "Pinterest"
+ },
+ {
+  "tag": "div",
+  "path": "div[5]/div[2]/ul[1]/li[5]/a[1]/div[1]/div[1]/#text",
+  "text": "Like"
+ }
+]
