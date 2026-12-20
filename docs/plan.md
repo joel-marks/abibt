@@ -22,7 +22,7 @@ Every section is a `Section` with `Container` inside it, so those two are not re
 |---|---|---|---|
 | 1 | "About Me"; left: two paragraphs, two badges, "Qualifications" list; right: tall portrait | white | `TextImageSection` with `Prose`, `LogoRow`, `SectionHeading` in its slot |
 
-Below 981px the portrait comes last, as on the live site. The gap in the middle of the live qualifications list is an empty item and is dropped (D2).
+Below 981px the portrait comes last, as on the live site. The gap in the middle of the live qualifications list is a stray line break and non-breaking space at the end of "Certificate & Cert HE Integrative Counselling"; it is dropped (D2).
 
 ### `/training/` (title "Training | Abi Boughton-Thomas")
 
@@ -141,7 +141,7 @@ One `<h1>` per page (D18). "Let’s Talk" becomes an `<h2>`, as do the four serv
 | | Status | Why |
 |---|---|---|
 | D1 Type scale | Applies | The live site has one size for all widths, so the ramps are gentle. Headings also get a line height of 1.2 instead of 1 |
-| D2 Clean Markdown | With a change | No Markdown on this site. The second half applies: empty paragraphs and list items are dropped |
+| D2 Clean Markdown | With a change | No Markdown on this site. The second half applies: empty paragraphs and stray trailing line breaks are dropped |
 | D3 Alt text | Applies | docs/alt-text-review.md |
 | D4 Small-text contrast | Applies | One colour fails at rest: the orange link. No grounds need darkening |
 | D5 Site name | Applies | Already consistent on the live site |

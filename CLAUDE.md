@@ -57,7 +57,7 @@ Decided in planning, 2026-12-20. Points still waiting for Joel are in docs/plan.
 - **D20. URLs not rebuilt.** The four empty category archives, `/feed/` and the WordPress attachment pages are left to 404. www redirects to the apex through GitHub Pages.
 - **D21. Internal links** are root-relative; every "Contact" link goes to `/#contact`.
 - **D22. Page width.** The gutter is `min(10vw, 135px)` and the content at most 1080px, which is the live site's 80% rule at every width.
-- **D23. No Markdown.** The site has no posts, so there is no content collection. D2 applies only to dropping empty paragraphs and list items.
+- **D23. No Markdown.** The site has no posts, so there is no content collection. D2 applies only to dropping empty paragraphs and stray trailing line breaks.
 - **D24. Verification** [D24]. `npm run build` then `npm run verify-text` after every build; the script's EXPECTED list names every deliberate text difference and nothing else.
 - **D25. Dormant decisions.** D12 (no outlined cards) and D14 (no copyright line) apply only if such elements are added.
 
