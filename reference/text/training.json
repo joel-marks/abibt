@@ -1,0 +1,152 @@
+[
+ {
+  "tag": "a",
+  "path": "div[1]/header[1]/div[1]/div[2]/nav[1]/ul[1]/li[1]/a[1]/#text",
+  "text": "Home"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/header[1]/div[1]/div[2]/nav[1]/ul[1]/li[2]/a[1]/#text",
+  "text": "About"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/header[1]/div[1]/div[2]/nav[1]/ul[1]/li[3]/a[1]/#text",
+  "text": "Training"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/header[1]/div[1]/div[2]/nav[1]/ul[1]/li[4]/a[1]/#text",
+  "text": "Contact"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/header[1]/div[1]/div[2]/div[1]/div[1]/span[1]/#text",
+  "text": "Select Page"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/header[1]/div[1]/div[2]/div[1]/div[1]/ul[1]/li[1]/a[1]/#text",
+  "text": "Home"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/header[1]/div[1]/div[2]/div[1]/div[1]/ul[1]/li[2]/a[1]/#text",
+  "text": "About"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/header[1]/div[1]/div[2]/div[1]/div[1]/ul[1]/li[3]/a[1]/#text",
+  "text": "Training"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/header[1]/div[1]/div[2]/div[1]/div[1]/ul[1]/li[4]/a[1]/#text",
+  "text": "Contact"
+ },
+ {
+  "tag": "h1",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/#text",
+  "text": "Training"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/h4[1]/span[1]/#text",
+  "text": "Bespoke training"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/#text",
+  "text": "Available to facilitate a range of workshops on wellbeing related themes:"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[1]/#text",
+  "text": "Solution focused practice"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[2]/#text",
+  "text": "Neuroscience informed stress resilience"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[3]/#text",
+  "text": "Positive psychology interventions to boost wellbeing"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[4]/#text",
+  "text": "Core coaching techniques"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[5]/#text",
+  "text": "Creative coaching techniques"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[6]/#text",
+  "text": "Anxiety management"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[7]/#text",
+  "text": "Wellbeing at work"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[8]/#text",
+  "text": "Creating rock solid habits"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[9]/#text",
+  "text": "Work-life balance planning using neuroscience informed techniques"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[2]/#text",
+  "text": "Delivered by face to face or by Zoom and tailored for your organisation’s needs."
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[3]/a[1]/#text",
+  "text": "Contact me today to find out how I can help your team."
+ },
+ {
+  "tag": "h3",
+  "path": "div[2]/div[1]/div[1]/h3[1]/#text",
+  "text": "Pin It on Pinterest"
+ },
+ {
+  "tag": "div",
+  "path": "div[5]/div[1]/#text",
+  "text": "Share This"
+ },
+ {
+  "tag": "div",
+  "path": "div[5]/div[2]/ul[1]/li[1]/a[1]/div[1]/div[1]/#text",
+  "text": "Facebook"
+ },
+ {
+  "tag": "div",
+  "path": "div[5]/div[2]/ul[1]/li[2]/a[1]/div[1]/div[1]/#text",
+  "text": "LinkedIn"
+ },
+ {
+  "tag": "div",
+  "path": "div[5]/div[2]/ul[1]/li[3]/a[1]/div[1]/div[1]/#text",
+  "text": "Twitter"
+ },
+ {
+  "tag": "div",
+  "path": "div[5]/div[2]/ul[1]/li[4]/a[1]/div[1]/div[1]/#text",
+  "text": "Pinterest"
+ },
+ {
+  "tag": "div",
+  "path": "div[5]/div[2]/ul[1]/li[5]/a[1]/div[1]/div[1]/#text",
+  "text": "Like"
+ }
+]

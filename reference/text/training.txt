@@ -1,0 +1,30 @@
+a         	Home
+a         	About
+a         	Training
+a         	Contact
+span      	Select Page
+a         	Home
+a         	About
+a         	Training
+a         	Contact
+h1        	Training
+span      	Bespoke training
+p         	Available to facilitate a range of workshops on wellbeing related themes:
+li        	Solution focused practice
+li        	Neuroscience informed stress resilience
+li        	Positive psychology interventions to boost wellbeing
+li        	Core coaching techniques
+li        	Creative coaching techniques
+li        	Anxiety management
+li        	Wellbeing at work
+li        	Creating rock solid habits
+li        	Work-life balance planning using neuroscience informed techniques
+p         	Delivered by face to face or by Zoom and tailored for your organisation’s needs.
+a         	Contact me today to find out how I can help your team.
+h3        	Pin It on Pinterest
+div       	Share This
+div       	Facebook
+div       	LinkedIn
+div       	Twitter
+div       	Pinterest
+div       	Like
