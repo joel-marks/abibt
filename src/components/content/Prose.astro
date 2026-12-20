@@ -1,0 +1,50 @@
+---
+/**
+ * Wraps rich body copy so page files can stay plain HTML: paragraph spacing,
+ * link colour and list styling come from here rather than from classes
+ * sprinkled through the copy.
+ */
+interface Props {
+  /** Cap the line length at --measure-reading (CLAUDE.md D31). */
+  measure?: boolean;
+  class?: string;
+}
+
+const { measure = false, class: className } = Astro.props;
+---
+
+<div
+  class:list={[
+    'prose-block text-body text-fg',
+    measure && 'max-w-[var(--measure-reading)]',
+    className,
+  ]}
+>
+  <slot />
+</div>
+
+<style>
+  .prose-block :global(p),
+  .prose-block :global(ul) {
+    margin-block-end: 1em;
+  }
+
+  .prose-block :global(> :last-child) {
+    margin-block-end: 0;
+  }
+
+  .prose-block :global(a) {
+    color: var(--color-link);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+
+  .prose-block :global(strong) {
+    font-weight: var(--font-weight-bold);
+  }
+
+  .prose-block :global(ul) {
+    list-style: disc;
+    padding-inline-start: 1em;
+  }
+</style>

@@ -47,7 +47,7 @@ The matching ss_homepage decision number is in square brackets. Where a decision
 
 ### Specific to this site
 
-Decided in planning, 2026-12-20. Points still waiting for Joel are in docs/plan.md §9 and are not recorded here.
+Decided in planning, 2026-12-20. D26 to D34 are Joel's answers to the questions in docs/plan.md §9, recorded during the build the same day.
 
 - **D15. Fixed header** (applies D7, D9, D10). One row, logo left and nav right, `position: fixed` at every width, transparent at rest and near-white once scrolled. It shrinks on scroll without moving the page. There is no top bar, so the revealing-bar half of D7 is dropped. No shadow at rest, `--shadow-nav-scrolled` once scrolled. `--nav-h` is the height of the scrolled header.
 - **D16. Mobile header** [D36]. Below 981px the hamburger sits at the right-hand edge, and "Contact" is always visible just left of it and left out of the panel. Tap targets are at least 44px. The header stays on screen, unlike the live site.
@@ -59,7 +59,16 @@ Decided in planning, 2026-12-20. Points still waiting for Joel are in docs/plan.
 - **D22. Page width.** The gutter is `min(10vw, 135px)` and the content at most 1080px, which is the live site's 80% rule at every width.
 - **D23. No Markdown.** The site has no posts, so there is no content collection. D2 applies only to dropping empty paragraphs and stray trailing line breaks.
 - **D24. Verification** [D24]. `npm run build` then `npm run verify-text` after every build; the script's EXPECTED list names every deliberate text difference and nothing else.
-- **D25. Dormant decisions.** D12 (no outlined cards) and D14 (no copyright line) apply only if such elements are added.
+- **D25. Dormant decision.** D12 (no outlined cards) applies only if such elements are added. D14 is in use: see D27.
+- **D26. Contact form** [D19] *(new visible text, approved)*. An OpenSendForm form goes in "Let’s Talk", under the "LinkedIn contact" button: labels "Name", "Email Address", "Message", "Submit", no new heading, `osf.js` deferred and loaded only on the homepage. **Not built yet:** it waits for Abi's own snippet in `docs/form-snippet.html`. Never use another site's form key.
+- **D27. Footer line** *(new visible text, approved)*. "© [year] Abi Boughton-Thomas" in the dark bar, year from D14. Nothing else and no credit line. Below 981px the footer reserves the back-to-top button's height (D13).
+- **D28. Favicon source** (applies D6). The two feathers from `Abi-logo-arrows_only-512px.gif`, centred on a square. Made by `npm run make-favicon`.
+- **D29. Share widgets dropped** *(visible text removed, approved)*. No share sidebar, "Pin It" button or Leaflet request.
+- **D30. Testimonial links** stay verbatim, including the wrong ones (ISSUES.md #1 to #3), until Abi sends the right addresses.
+- **D31. Reading measure** [D34, adapted] *(scoped exception to rule 4)*. The homepage introduction and the testimonials are capped at `--measure-reading` (68ch), left-aligned. ss_homepage's D33 (heading face) does not apply.
+- **D32. Hero titles** (applies D4) *(scoped exception to rule 4)*. Home: white title over a gradient of 25% black that fades out above it. Training: `--color-heading` title, no shadow, on the washed photo.
+- **D33. LinkedIn menu mark.** "in" in a rounded square, CSS only and `aria-hidden`; the link's accessible name is "LinkedIn".
+- **D34. Service marks** [D28, D35]. One mark for all four service lists: the CSS-drawn arrow in a maroon ring (`ArrowCircle`, `tone="outlined"`).
 
 ## Git workflow
 - All changes are made on a descriptively named branch, never directly on main.

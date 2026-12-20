@@ -1,0 +1,22 @@
+---
+/**
+ * Arrow circle, title and rich text (slot). The circle and arrow are the
+ * shared CSS-drawn ArrowCircle (CLAUDE.md D34), decorative.
+ */
+import ArrowCircle from './ArrowCircle.astro';
+import SectionHeading from './SectionHeading.astro';
+interface Props {
+  title: string;
+  headingLevel?: 2 | 3 | 4;
+}
+
+const { title, headingLevel = 3 } = Astro.props;
+---
+
+<div class="grid grid-cols-[var(--size-marker)_1fr] gap-x-[var(--space-marker-gap)]">
+  <ArrowCircle direction="right" size="sm" tone="outlined" />
+  <div>
+    <SectionHeading level={headingLevel} size="base-lg" class="mb-2">{title}</SectionHeading>
+    <slot />
+  </div>
+</div>

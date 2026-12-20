@@ -53,11 +53,31 @@ const PAGES = JSON.parse(await readFile(path.join(root, 'scripts/pages.json'), '
  * listed here is a real failure.
  */
 const EXPECTED = {
-  // Emptied on copying from ss_homepage: its entries named that site's decisions.
   /** In the build, not on the live site. */
-  added: [],
+  added: [
+    // Accessibility addition, visible only on keyboard focus (docs/plan.md §5).
+    { text: 'Skip to content', count: 1 },
+    // Copyright line (D14, D27).
+    { text: `© ${new Date().getFullYear()} Abi Boughton-Thomas`, count: 1 },
+  ],
   /** On the live site, not in the build. */
-  removed: [],
+  removed: [
+    // Divi's hidden label for the mobile menu; the button has its own name.
+    { text: 'Select Page', count: 1 },
+    // The service icons: letters in an icon font (D34).
+    { text: '1', count: 1, pages: ['home'] },
+    { text: '\ue001', count: 1, pages: ['home'] },
+    { text: '\ue030', count: 1, pages: ['home'] },
+    { text: 'Z', count: 1, pages: ['home'] },
+    // The share widgets (D29).
+    { text: 'Pin It on Pinterest', count: 1 },
+    { text: 'Share This', count: 1, pages: ['about', 'training'] },
+    { text: 'Facebook', count: 1, pages: ['about', 'training'] },
+    { text: 'LinkedIn', count: 1, pages: ['about', 'training'] },
+    { text: 'Twitter', count: 1, pages: ['about', 'training'] },
+    { text: 'Pinterest', count: 1, pages: ['about', 'training'] },
+    { text: 'Like', count: 1, pages: ['about', 'training'] },
+  ],
 };
 
 /**

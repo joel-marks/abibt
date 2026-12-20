@@ -1,0 +1,30 @@
+---
+/** Testimonials in columns, stacking to one column at ≤980px. */
+import TestimonialCard, { type Testimonial } from './TestimonialCard.astro';
+
+interface Props {
+  items: Testimonial[];
+  columns?: number;
+  class?: string;
+}
+
+const { items, columns = 1, class: className } = Astro.props;
+---
+
+<div
+  class:list={[
+    'testimonial-grid grid grid-cols-1 gap-x-[var(--space-col-x)] gap-y-[var(--space-testimonial-y)]',
+    className,
+  ]}
+  style={`--grid-cols: repeat(${columns}, minmax(0, 1fr))`}
+>
+  {items.map((item) => <TestimonialCard {...item} />)}
+</div>
+
+<style>
+  @media (min-width: 981px) {
+    .testimonial-grid {
+      grid-template-columns: var(--grid-cols);
+    }
+  }
+</style>

@@ -1,0 +1,90 @@
+---
+/**
+ * Full-width photo behind the fixed header, with the page title at the bottom
+ * left (CLAUDE.md D11, D32). The photo is decorative and is an <Image> rather
+ * than a CSS background, so that it is resized and loaded early.
+ *
+ * `scrim`: white title over a dark gradient that covers the title and fades
+ * out just above it. `wash`: dark title over a photo lightened with white.
+ */
+import { Image } from 'astro:assets';
+import Container from '../layout/Container.astro';
+import SectionHeading from './SectionHeading.astro';
+
+interface Props {
+  title: string;
+  image: ImageMetadata;
+  treatment: 'scrim' | 'wash';
+  height?: 'default' | 'lg';
+}
+
+const { title, image, treatment, height = 'default' } = Astro.props;
+
+// The photo covers the box, so on a narrow screen its width follows from the
+// box's height. These are the tallest the two heroes get.
+const tallest = height === 'lg' ? 400 : 235;
+const coverWidth = Math.round((tallest * image.width) / image.height);
+---
+
+<section class:list={['hero', `hero-${treatment}`, height === 'lg' && 'hero-lg']}>
+  <Image
+    src={image}
+    alt=""
+    widths={[768, 1440, 2126]}
+    sizes={`max(100vw, ${coverWidth}px)`}
+    loading="eager"
+    fetchpriority="high"
+    class="photo"
+  />
+  <div class="title">
+    <Container>
+      <SectionHeading level={1} size="3xl" color={treatment === 'scrim' ? 'on-accent' : 'heading'}>
+        {title}
+      </SectionHeading>
+    </Container>
+  </div>
+</section>
+
+<style>
+  .hero {
+    --_top: var(--space-hero);
+    position: relative;
+    isolation: isolate;
+    padding-top: calc(var(--_top) - var(--space-hero-fade));
+  }
+
+  .hero-lg {
+    --_top: var(--space-hero-lg);
+  }
+
+  .photo {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .title {
+    padding-top: var(--space-hero-fade);
+    padding-bottom: var(--space-hero-b);
+  }
+
+  .hero-scrim .title {
+    background-image: linear-gradient(
+      to top,
+      var(--color-hero-scrim) calc(100% - var(--space-hero-fade)),
+      transparent
+    );
+    text-shadow: var(--shadow-hero-text);
+  }
+
+  .hero-wash::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-color: var(--color-hero-wash);
+  }
+</style>

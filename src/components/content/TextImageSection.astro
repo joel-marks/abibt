@@ -1,0 +1,79 @@
+---
+/**
+ * Optional heading over a two-column text/image row. Opens the About page.
+ * Below 981px the image comes after the text, which is how the live site stacks.
+ */
+import { Image } from 'astro:assets';
+import Section, { type Background } from '../layout/Section.astro';
+import Row from '../layout/Row.astro';
+import Col from '../layout/Col.astro';
+import SectionHeading from './SectionHeading.astro';
+
+interface Props {
+  id?: string;
+  heading?: string;
+  headingLevel?: 1 | 2 | 3 | 4;
+  image: ImageMetadata;
+  imageAlt: string;
+  imageSide: 'left' | 'right';
+  background?: Background;
+  paddingTop?: 'section' | 'header' | 'none';
+  /** Text column, then image column, as fractional weights. */
+  cols?: [number, number];
+  /** Rendered width of the image column in CSS pixels, for srcset sizing. */
+  imageWidth?: number;
+}
+
+const {
+  id,
+  heading,
+  headingLevel = 2,
+  image,
+  imageAlt,
+  imageSide,
+  background = 'white',
+  paddingTop = 'section',
+  cols = [1, 1],
+  imageWidth = 510,
+} = Astro.props;
+
+const picture = {
+  src: image,
+  alt: imageAlt,
+  widths: [480, 768, imageWidth * 2].filter((w) => w < image.width).concat(image.width),
+  sizes: `(min-width: 981px) ${imageWidth}px, 80vw`,
+  class: 'mx-auto rounded shadow-soft',
+};
+---
+
+<Section id={id} background={background} paddingTop={paddingTop}>
+  {
+    heading && (
+      <SectionHeading level={headingLevel} size="3xl" class="mb-[var(--space-title-gap)]">
+        {heading}
+      </SectionHeading>
+    )
+  }
+
+  <Row cols={imageSide === 'left' ? [cols[1], cols[0]] : cols}>
+    {
+      imageSide === 'left' && (
+        <Col mobileOrder={2} class="max-lg:mt-[var(--space-module)]">
+          <Image {...picture} />
+        </Col>
+      )
+    }
+
+    <Col mobileOrder={1}>
+      <slot />
+    </Col>
+
+    {
+      imageSide === 'right' && (
+        <Col mobileOrder={2} class="max-lg:mt-[var(--space-module)]">
+          <Image {...picture} />
+        </Col>
+      )
+    }
+  </Row>
+</Section>

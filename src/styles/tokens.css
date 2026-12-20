@@ -1,0 +1,182 @@
+/*
+ * Design tokens: the only file in the project that contains literal colour
+ * values, font stacks or sizes (CLAUDE.md, locked stack).
+ *
+ * Values come from docs/design-tokens.md, which records the live value and the
+ * evidence for each. Components reference tokens only.
+ */
+
+@import 'tailwindcss';
+
+@theme {
+  /* Reset: drop Tailwind's default palette, type scale and breakpoints so only
+   * the semantic tokens below exist (CLAUDE.md, locked stack). */
+  --color-*: initial;
+  --font-*: initial;
+  --text-*: initial;
+  --breakpoint-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+
+  /* Breakpoints are Divi's. `lg` (981px) drives the nav swap and all column
+   * stacking. */
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 981px;
+  --breakpoint-xl: 1350px;
+
+  /* Typography. The reset above also clears the weights, so the ones in use
+   * are named here. */
+  --font-heading: var(--font-heading-face), ui-serif, Georgia, serif;
+  --font-body: var(--font-body-face), ui-sans-serif, system-ui, sans-serif;
+  --default-font-family: var(--font-body);
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Fluid scale (CLAUDE.md D1): one clamp() ramp per size, 390px to 1350px.
+   * 28px is the floor for hero titles, so they stay "large text" for contrast. */
+  --text-3xl: clamp(28px, 1.6738rem + 0.3125vw, 31px);
+  --text-3xl--line-height: 1.2;
+  --text-2xl: clamp(24px, 1.4492rem + 0.2083vw, 26px);
+  --text-2xl--line-height: 1.2;
+  --text-xl: clamp(20px, 1.1992rem + 0.2083vw, 22px);
+  --text-xl--line-height: 1.2;
+  /* These do not need a ramp: they fit at 390px as they are. */
+  --text-base-lg: 18px;
+  --text-base-lg--line-height: 1.2;
+  --text-body: 16px;
+  --text-body--line-height: 1.7;
+  --leading-quote: 1.5;
+  --text-nav: 15px;
+  --text-nav--line-height: 1;
+  --text-button: 20px;
+  --text-button--line-height: 1.7;
+  --text-sm: 14px;
+  --text-sm--line-height: 1.7;
+
+  /* Colour. `accent` is the client's maroon. `link` is the live site's orange
+   * darkened, same hue, to pass AA as small text (CLAUDE.md D4, D19; ratios in
+   * docs/design-tokens.md §2). */
+  --color-canvas: #721c32;
+  --color-bg: #ffffff;
+  --color-fg: #666666;
+  --color-heading: #333333;
+  --color-accent: #721c32;
+  --color-accent-strong: #591627;
+  --color-accent-soft: #8e4b5c;
+  --color-accent-wash: rgb(114 28 50 / 0.05);
+  --color-on-accent: #ffffff;
+  --color-link: #a36712;
+  /* Only just passes on the home hero: do not lighten. */
+  --color-nav: rgb(0 0 0 / 0.6);
+  --color-fg-mobile-nav: #666666;
+
+  --color-surface: #ffffff;
+  --color-surface-sunken: #f2f2f2;
+  --color-header-scrolled: rgb(255 255 255 / 0.97);
+  --color-header-mobile: rgb(255 255 255 / 0.95);
+  --color-hero-wash: rgb(255 255 255 / 0.51);
+  --color-hero-scrim: rgb(0 0 0 / 0.25);
+  --color-footer: #171717;
+  --color-on-footer-muted: #d1d1d1;
+  --gradient-warm: linear-gradient(324deg, #ffe0e0 0%, #fff8dd 100%);
+
+  /* Spacing */
+  --spacing: 4px;
+  --space-section: 81px;
+  --space-section-sm: 80px;
+  --space-module: 30px;
+  --space-title-gap: 30px;
+  --space-col-x: 5.5%;
+  --space-testimonial-y: 60px;
+  --space-panel-y: 20px;
+  /* The live site's "80% of the window, at most 1080px" (CLAUDE.md D22). */
+  --space-page-x: min(10vw, 135px);
+  --space-nav-x: 26px;
+  --space-nav-x-sm: 8px;
+  --space-nav-underline-offset: 8px;
+  --space-marker-gap: 15px;
+  --space-float: 20px;
+  /* Photo above a hero title; includes the header, which lies over the photo.
+   * `fade` is the part of it in which the home scrim fades in. */
+  --space-hero-lg: 252px;
+  --space-hero: 170px;
+  --space-hero-b: 25px;
+  --space-hero-fade: 60px;
+
+  /* Widths and sizes. Container widths include the gutter: 1080 + 2 x 135. */
+  --width-wide: 1350px;
+  --width-default: 1350px;
+  --width-prose: 1119px;
+  /* Reading measure (CLAUDE.md D31), in ch of the 16px body face. */
+  --measure-reading: 68ch;
+  --size-portrait: 90px;
+  --size-portrait-lg: 28%;
+  --size-badge: 90%;
+  /* The arrow circle in front of a service list (CLAUDE.md D34). */
+  --size-marker: 46px;
+  --size-marker-border: 2px;
+  /* The CSS-drawn arrow inside a circle. Length and head width are ratios of
+   * the circle; the optical shift is a ratio of the arrow length. */
+  --size-arrow-stroke-sm: 2px;
+  --size-arrow-stroke-md: 3px;
+  --arrow-length-ratio: 0.5;
+  --arrow-head-ratio: 0.3;
+  --arrow-optical-shift: 0.02;
+  --size-nav-underline: 2px;
+  /* The "in" mark (CLAUDE.md D33). */
+  --size-nav-mark: 20px;
+  --text-nav-mark: 14px;
+  --size-float: 48px;
+  --size-tap: 44px;
+  --size-burger-w: 24px;
+  --size-burger-bar: 2px;
+  --space-burger-gap: 5px;
+  --size-panel-border: 3px;
+  --size-button-border: 2px;
+
+  /* Radii */
+  --radius-sm: 3px;
+  --radius: 10px;
+  --radius-pill: 100px;
+
+  /* Shadows */
+  --shadow-soft: 0 12px 18px -6px rgb(0 0 0 / 0.3);
+  --shadow-portrait: inset 0 0 3px rgb(0 0 0 / 0.3);
+  --shadow-nav: none;
+  --shadow-nav-scrolled: 0 1px 2px rgb(0 0 0 / 0.06), 0 12px 28px -12px rgb(0 0 0 / 0.20);
+  --shadow-float: 0 4px 10px -2px rgb(0 0 0 / 0.14), 0 14px 30px -12px rgb(0 0 0 / 0.28);
+  --shadow-hero-text: 0.08em 0.08em 0.08em rgb(0 0 0 / 0.64);
+}
+
+/* Chrome metrics. `--nav-h` is the height of the *scrolled* header, the one an
+ * anchor lands under. It is measured at runtime by <site-header>; the value
+ * here is the no-JS fallback (CLAUDE.md D10, D15). */
+:root {
+  --size-header: 80px;
+  --size-header-compact: 60px;
+  --size-logo-h: 43px;
+  --size-logo-h-compact: 35px;
+
+  --nav-h: var(--size-header-compact);
+  --anchor-offset: calc(var(--nav-h) + 10vh);
+  --duration-chrome: 250ms;
+  --duration-toggle: 150ms;
+  --ease-chrome: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (min-width: 981px) {
+  :root {
+    --size-header: 113px;
+    --size-header-compact: 53px;
+    --size-logo-h: 74px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-chrome: 0ms;
+    --duration-toggle: 0ms;
+  }
+}

@@ -1,6 +1,6 @@
 # Alt text for client sign-off
 
-Written 2026-12-20 under CLAUDE.md D3. Only the logo has a description on the live site (ISSUES.md #24). Descriptions are read by screen readers and search engines, and appear if an image fails to load. Nothing visible on the page changes.
+Written 2026-12-20 under CLAUDE.md D3, and now live on the site exactly as listed here. Only the logo has a description on the live site (ISSUES.md #24). Descriptions are read by screen readers and search engines, and appear if an image fails to load. Nothing visible on the page changes.
 
 **Abi: please read the "Proposed alt text" column and tell Joel about anything you would word differently**, especially the two descriptions of you.
 

@@ -1,0 +1,88 @@
+---
+/**
+ * Document shell: head, fonts, chrome, page slot.
+ *
+ * `<title>` strings are the live site's own (docs/plan.md §5). The live site
+ * has no meta descriptions, so there are none here.
+ */
+import { Font } from 'astro:assets';
+import '../styles/global.css';
+
+import StickyHeader from '../components/chrome/StickyHeader.astro';
+import SiteHeader from '../components/chrome/SiteHeader.astro';
+import SiteFooter from '../components/chrome/SiteFooter.astro';
+import BackToTop from '../components/chrome/BackToTop.astro';
+
+import { SITE_NAME, SITE_LOCALE, navItems, copyright, MENU_LABEL, TOP_LABEL } from '../data/site';
+
+interface Props {
+  /** Full <title>, exactly as the live page has it. */
+  title: string;
+  /** Canonical path, with leading and trailing slashes. */
+  path: string;
+}
+
+const { title, path } = Astro.props;
+
+const canonical = new URL(path, Astro.site).href;
+---
+
+<!doctype html>
+<html lang={SITE_LOCALE}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <link rel="canonical" href={canonical} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:title" content={title} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+
+    {/* Derived from the feathers in the logo; the live site has none (D6, D28). */}
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <Font cssVariable="--font-heading-face" preload={[{ weight: 500, subset: 'latin' }]} />
+    <Font cssVariable="--font-body-face" preload={[{ weight: 500, subset: 'latin', style: 'normal' }]} />
+  </head>
+
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <StickyHeader>
+      <SiteHeader nav={navItems} currentPath={path} menuLabel={MENU_LABEL} />
+    </StickyHeader>
+
+    <main id="main" class="scroll-mt-[var(--anchor-offset)]">
+      <slot />
+    </main>
+
+    <SiteFooter copyright={copyright} />
+
+    <BackToTop label={TOP_LABEL} />
+  </body>
+</html>
+
+<style>
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 100;
+    padding: 12px 24px;
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+  }
+
+  .skip-link:focus {
+    position: fixed;
+    left: 0;
+  }
+</style>

@@ -1,0 +1,67 @@
+---
+/**
+ * The workhorse: every page section is one of these. Full-bleed background,
+ * capped inner container, section rhythm that tightens below 768px.
+ *
+ * Any section given an `id` is an in-page anchor target, so it also gets the
+ * standard offset that keeps it clear of the fixed header (CLAUDE.md D10).
+ */
+import Container from './Container.astro';
+
+export type Background = 'white' | 'sunken' | 'warm';
+
+interface Props {
+  id?: string;
+  background?: Background;
+  width?: 'wide' | 'default' | 'prose' | 'full';
+  /** `header` leaves room for the fixed header, on a page that opens without a hero. */
+  paddingTop?: 'section' | 'header' | 'none';
+  paddingBottom?: 'section' | 'none';
+  as?: 'section' | 'div';
+  class?: string;
+}
+
+const {
+  id,
+  background = 'white',
+  width = 'wide',
+  paddingTop = 'section',
+  paddingBottom = 'section',
+  as: Tag = 'section',
+  class: className,
+} = Astro.props;
+
+const backgrounds: Record<Background, string> = {
+  white: 'bg-bg',
+  sunken: 'bg-surface-sunken',
+  warm: 'bg-(image:--gradient-warm)',
+};
+
+const padY = {
+  section: 'pt-[var(--space-section-sm)] md:pt-[var(--space-section)]',
+  header:
+    'pt-[calc(var(--size-header)+var(--space-section-sm))] md:pt-[calc(var(--size-header)+var(--space-section))]',
+  none: 'pt-0',
+};
+
+const padB = {
+  section: 'pb-[var(--space-section-sm)] md:pb-[var(--space-section)]',
+  none: 'pb-0',
+};
+---
+
+<Tag
+  id={id}
+  class:list={[
+    'w-full',
+    id && 'scroll-mt-[var(--anchor-offset)]',
+    backgrounds[background],
+    padY[paddingTop],
+    padB[paddingBottom],
+    className,
+  ]}
+>
+  <Container width={width}>
+    <slot />
+  </Container>
+</Tag>
