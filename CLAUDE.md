@@ -70,6 +70,7 @@ Decided in planning, 2026-12-20. D26 to D34 are Joel's answers to the questions 
 - **D33. LinkedIn menu mark.** "in" in a rounded square, CSS only and `aria-hidden`; the link's accessible name is "LinkedIn".
 - **D34. Service marks** [D28, D35]. One mark for all four service lists: the CSS-drawn arrow in a maroon ring (`ArrowCircle`, `tone="outlined"`).
 - **D35. Contact form build** (applies D26) [D19, D25, D26, D32]. The key is the one in `docs/form-snippet.html` (ending e43b). The form sends `name`, `email` and `message`, plus the `_osf_hp` honeypot; the snippet has no `name` field, so it is added as ss_homepage sends it. The button reads "Submit", not the snippet's "Send". All three fields are required. Placeholders show the labels, with a visually hidden `<label>` each. Fields are stacked and left-aligned in the right-hand column. `ContactForm` carries the `osf.js` tag and imports `src/styles/osf.css`, so only the homepage loads them. No reCAPTCHA; status messages and Turnstile come from the service.
+- **D36. Contact sentence** (applies D4, D26) *(changed visible text, approved)*. Joel, 2026-12-20: sentence updated now the form works. In "Let’s Talk", "Contact me directly on LinkedIn." reads "Contact me using the form below or directly on LinkedIn." "LinkedIn" links to the same URL as the "LinkedIn contact" button, which is unchanged. The link is underlined, in `--color-link-on-sunken`.
 
 ## Git workflow
 - All changes are made on a descriptively named branch, never directly on main.

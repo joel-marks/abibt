@@ -64,11 +64,17 @@ const EXPECTED = {
     { text: 'Email Address', count: 1, pages: ['home'] },
     { text: 'Message', count: 1, pages: ['home'] },
     { text: 'Submit', count: 1, pages: ['home'] },
+    // The sentence above the button, split into three nodes by its link (D36).
+    { text: 'Contact me using the form below or directly on', count: 1, pages: ['home'] },
+    { text: 'LinkedIn', count: 1, pages: ['home'] },
+    { text: '.', count: 1, pages: ['home'] },
   ],
   /** On the live site, not in the build. */
   removed: [
     // Divi's hidden label for the mobile menu; the button has its own name.
     { text: 'Select Page', count: 1 },
+    // Reworded now that the form works (D36).
+    { text: 'Contact me directly on LinkedIn.', count: 1, pages: ['home'] },
     // The service icons: letters in an icon font (D34).
     { text: '1', count: 1, pages: ['home'] },
     { text: '\ue001', count: 1, pages: ['home'] },

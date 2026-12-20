@@ -36,6 +36,16 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 
 **What changed:** The dark bar at the bottom of each page was empty. It now says "© 2026 Abi Boughton-Thomas". The year updates whenever the site is republished. The bar is a little taller to fit it, and taller again on phones so that the "back to top" button never covers the words.
 
+### 16. Sentence above the "LinkedIn contact" button *(new wording)*
+
+**Old:** "Contact me directly on LinkedIn."
+
+**New:** "Contact me using the form below or directly on LinkedIn."
+
+**What changed:** The sentence now mentions the form. "LinkedIn" in it is a link to the same page as the button, in a slightly darker orange than the Training link so that it is readable on grey. The button is unchanged.
+
+**Approved / Revert:** ______________________
+
 ## Colours and look
 
 ### 5. Darker link colour

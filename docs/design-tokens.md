@@ -42,7 +42,7 @@ Small text needs 4.5:1. Large text (24px and up, or bold from 18.66px) needs 3:1
 | **Link `#edb059` on white** | **1.92** | **Fail.** Propose `#a36712`, same hue and saturation: 4.66 |
 | **Nav hover (70% opacity)** | below idle | **Fail on the heroes.** Use maroon on hover instead |
 
-The link is the only failing small-text colour at rest. The darker link passes on white only (4.16 on `#f2f2f2`); nothing uses it there.
+The link is the only failing small-text colour at rest. The darker link passes on white only (4.16 on `#f2f2f2`); the one link there (D36) uses `--color-link-on-sunken`, `#995f0f`, same hue: 4.69.
 
 ### Measured on the built site, 2026-12-20
 
@@ -180,6 +180,7 @@ Resets, breakpoints, reduced-motion block, arrow and burger tokens are copied fr
   --color-accent-soft: #8e4b5c;
   --color-on-accent: #ffffff;
   --color-link: #a36712;
+  --color-link-on-sunken: #995f0f;
   --color-nav: rgb(0 0 0 / 0.6);
   --color-fg-mobile-nav: #666666;
   --color-surface: #ffffff;

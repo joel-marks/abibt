@@ -68,6 +68,8 @@
   --color-accent-wash: rgb(114 28 50 / 0.05);
   --color-on-accent: #ffffff;
   --color-link: #a36712;
+  /* The same hue, darker: --color-link is only 4.16:1 on surface-sunken (D36). */
+  --color-link-on-sunken: #995f0f;
   /* Only just passes on the home hero: do not lighten. */
   --color-nav: rgb(0 0 0 / 0.6);
   --color-fg-mobile-nav: #666666;
