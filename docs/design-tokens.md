@@ -44,7 +44,23 @@ Small text needs 4.5:1. Large text (24px and up, or bold from 18.66px) needs 3:1
 
 The link is the only failing small-text colour at rest. The darker link passes on white only (4.16 on `#f2f2f2`); nothing uses it there.
 
-### Hero headings (large text, 3:1)
+### Measured on the built site, 2026-12-20
+
+Worst pixel behind the text, at 320, 390, 768, 981 and 1440px where it varies. Everything passes.
+
+| Pair | Ratio | Needs |
+|---|---|---|
+| Home title on photo and scrim | 3.35 (320) to 3.69 | 3 |
+| Training title on photo and wash | 3.31 (390) to 7.46 | 3 |
+| Idle nav on the home / Training hero | 4.73 / 4.88 | 4.5 |
+| Active nav on the home / Training hero | 6.13 / 8.28 | 4.5 |
+| Nav hover on the home hero | 6.18 | 4.5 |
+| Testimonial text / names on the gradient | 4.79 / 4.67 | 4.5 |
+| Link on white | 4.66 | 4.5 |
+| Contact text / button / button hover on grey | 5.13 / 5.67 / 5.14 | 4.5 |
+| Copyright line | 11.74 | 4.5 |
+
+### Hero headings (large text, 3:1), before any treatment
 
 White text, ignoring the live text shadow, which WCAG does not count:
 
@@ -98,7 +114,7 @@ Hero titles have the shadow `0.08em 0.08em 0.08em` black at 64%: `--shadow-hero-
 | 16px after paragraphs | `Prose` (1em) | Same |
 | 90px portrait, then 30px | `--size-portrait`, `--space-module` | |
 | 46px icon ring, 15px gap, 2px border | `--size-marker`, `--space-marker-gap`, `--size-marker-border` | |
-| 22px after each nav item | `--space-nav-x` | Same |
+| 22px after each nav item | `--space-nav-x: 26px` | The visible gap: 22px plus the space between items |
 | Content is 80% of the window, at most 1080px | `--space-page-x: min(10vw, 135px)`, `--width-wide: 1350px` | Width includes the gutter: 1350 − 2 × 135 = 1080. Matches the live margins at every width measured |
 | Training copy: 849px column | `--width-prose: 1119px` | 849 + 2 × 135. The extra inset on phones is dropped |
 | Hero top padding: 252px home, 170px Training; 25px below the title | `--space-hero-lg`, `--space-hero`, `--space-hero-b` | Same at every width. Includes the header, which overlays the photo |
@@ -128,6 +144,8 @@ Tokens: `--size-header: 113px` (80px below 981px), `--size-header-compact: 53px`
 | n/a | `--shadow-float` as the reference (back to top) |
 
 ## 7. Proposed `src/styles/tokens.css`
+
+As planned. `src/styles/tokens.css` is now the source of truth; it adds a few tokens (footer text, button hover, hero fade, testimonial gap, menu mark).
 
 Resets, breakpoints, reduced-motion block, arrow and burger tokens are copied from the reference. Values that depend on an open question are marked.
 
@@ -180,7 +198,7 @@ Resets, breakpoints, reduced-motion block, arrow and burger tokens are copied fr
   --space-title-gap: 30px;
   --space-col-x: 5.5%;
   --space-page-x: min(10vw, 135px);
-  --space-nav-x: 22px;
+  --space-nav-x: 26px;
   --space-nav-underline-offset: 8px;
   --space-marker-gap: 15px;
   --space-float: 20px;

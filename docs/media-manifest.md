@@ -26,4 +26,4 @@ No file carries GPS data.
 
 ## Added in planning
 
-`Abi-logo-arrows_only-512px.gif` (512×130), from `wp-content/uploads/2017/07/`. No page shows it. It is the proposed favicon source (docs/plan.md, question 3).
+`Abi-logo-arrows_only-512px.gif` (512×130), from `wp-content/uploads/2017/07/`. No page shows it. It is the source of the favicon (CLAUDE.md D28), made by `npm run make-favicon`.

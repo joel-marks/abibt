@@ -2,13 +2,13 @@
 
 A plain-English list of every place the new website will look or behave differently from the WordPress one at abiboughtonthomas.com. Apart from items marked **wording**, every word, comma and quote mark is copied across exactly, including typos. Those are listed separately in ISSUES.md as things to consider fixing later.
 
-**Draft, 2026-12-20.** Written in planning; finished when the site is built. Items marked *(proposed)* are waiting for Joel's decision in docs/plan.md.
+**Finished with the build, 2026-12-20.**
 
 Please mark each item **Approved** (keep it) or **Revert** (put it back the old way).
 
 ## Wording
 
-### 1. Share buttons removed *(proposed)*
+### 1. Share buttons removed
 
 **What changed:** The coloured share bar on About and Training (Facebook, LinkedIn, Twitter, Pinterest, Like) and the "Pin It" button that appears on pictures have gone.
 
@@ -16,19 +16,23 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 
 **Approved / Revert:** ______________________
 
-### 2. A leftover map tool removed *(proposed)*
+### 2. A leftover map tool removed
 
 **What changed:** Nothing you can see. Every page was asking for a map tool from an address that no longer exists, though no page has a map.
 
 **Approved / Revert:** ______________________
 
-### 3. Contact form *(proposed, new wording)*
+### 3. Contact form *(new wording)*
 
-To be written once Joel has decided.
+**Contact form: waiting for Abi's OpenSendForm snippet.** Until it arrives there is no form on the site, and "LinkedIn contact" is still the only way to reach you.
 
-### 4. Copyright line in the footer *(proposed, new wording)*
+**What will change:** A short form will go under the "LinkedIn contact" button in "Let’s Talk", with the labels "Name", "Email Address", "Message" and a "Submit" button.
 
-To be written once Joel has decided.
+**Why:** Someone without a LinkedIn account has no way to contact you now.
+
+### 4. Copyright line in the footer *(new wording)*
+
+**What changed:** The dark bar at the bottom of each page was empty. It now says "© 2026 Abi Boughton-Thomas". The year updates whenever the site is republished. The bar is a little taller to fit it, and taller again on phones so that the "back to top" button never covers the words.
 
 ## Colours and look
 
@@ -40,15 +44,15 @@ To be written once Joel has decided.
 
 **Approved / Revert:** ______________________
 
-### 6. Titles over the photos *(proposed)*
+### 6. Titles over the photos
 
-**What changed:** On the homepage, the photo is slightly darker behind the title. On Training, the title is dark instead of white.
+**What changed:** On the homepage, the photo is darker behind the title, fading out above it. On Training, the title is dark instead of white, without a shadow.
 
 **Why:** White on these pale photos is hard to read.
 
 **Approved / Revert:** ______________________
 
-### 7. Icons redrawn *(proposed)*
+### 7. Icons redrawn
 
 **What changed:** The four icons beside your services (arrows, key, heart, tick) become one arrow in the same maroon ring, echoing your logo. The LinkedIn icon in the menu is redrawn with plain letters.
 
@@ -56,9 +60,9 @@ To be written once Joel has decided.
 
 **Approved / Revert:** ______________________
 
-### 8. Shorter lines of text *(proposed)*
+### 8. Shorter lines of text
 
-**What changed:** On a computer, the homepage introduction and the longer testimonials no longer run the full width of the page.
+**What changed:** On a computer, the homepage introduction and the testimonials no longer run the full width of the page.
 
 **Why:** Very long lines are tiring to read.
 
@@ -66,7 +70,7 @@ To be written once Joel has decided.
 
 ### 9. Heading sizes and spacing
 
-**What changed:** Headings are very slightly smaller on phones, with a little more room between lines when they wrap. Spacing between sections is now even.
+**What changed:** Headings are very slightly smaller on phones, with a little more room between lines when they wrap. Spacing between sections is now even, which puts "About Me" a little lower on its page and the testimonials a little closer together. On phones, the Training text uses the full width. An empty line in the middle of your qualifications list has gone.
 
 **Approved / Revert:** ______________________
 
@@ -74,7 +78,7 @@ To be written once Joel has decided.
 
 ### 10. The menu stays on screen on phones
 
-**What changed:** The top bar now stays in view as you scroll, as it already does on a computer. "Contact" is always visible beside the menu button. The page you are on is underlined.
+**What changed:** The top bar now stays in view as you scroll, as it already does on a computer, with a soft shadow under it once you scroll. "Contact" is always visible beside the menu button. The page you are on is underlined.
 
 **Why:** LinkedIn and "Let’s Talk" are the routes to you, so they should be one tap away.
 
@@ -86,9 +90,9 @@ To be written once Joel has decided.
 
 **Approved / Revert:** ______________________
 
-### 12. "Back to top" button
+### 12. "Back to top" button and "LinkedIn contact"
 
-**What changed:** The grey tab at the right edge becomes a round maroon button at the bottom right.
+**What changed:** The grey tab at the right edge becomes a round maroon button at the bottom right. "LinkedIn contact" looks the same, but an arrow no longer slides in when you point at it.
 
 **Approved / Revert:** ______________________
 
@@ -96,7 +100,7 @@ To be written once Joel has decided.
 
 ### 13. Image descriptions and a website icon
 
-**What changed:** Meaningful images have a short written description, which only screen readers and search engines use. Please check the list in docs/alt-text-review.md. Browser tabs will also show a small icon taken from your logo *(which part: proposed)*.
+**What changed:** Meaningful images have a short written description, which only screen readers and search engines use. Please check the list in docs/alt-text-review.md. Browser tabs will also show a small icon: the two feathers from your logo.
 
 **Why:** The old site had neither.
 
