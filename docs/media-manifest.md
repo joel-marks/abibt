@@ -22,4 +22,8 @@ No file carries GPS data.
 ## Not downloaded
 
 - `preloader.gif`: a Divi theme asset referenced in inline CSS, not content.
-- The other media library items are used on no captured page. One may help in planning: `wp-content/uploads/2017/07/Abi-logo-arrows_only-512px.gif` (arrows-only logo, a possible favicon source).
+- The other media library items are used on no captured page.
+
+## Added in planning
+
+`Abi-logo-arrows_only-512px.gif` (512×130), from `wp-content/uploads/2017/07/`. No page shows it. It is the proposed favicon source (docs/plan.md, question 3).

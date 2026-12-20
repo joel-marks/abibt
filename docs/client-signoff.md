@@ -1,0 +1,119 @@
+# Client sign-off: differences from the live site
+
+A plain-English list of every place the new website will look or behave differently from the WordPress one at abiboughtonthomas.com. Apart from items marked **wording**, every word, comma and quote mark is copied across exactly, including typos. Those are listed separately in ISSUES.md as things to consider fixing later.
+
+**Draft, 2026-12-20.** Written in planning; finished when the site is built. Items marked *(proposed)* are waiting for Joel's decision in docs/plan.md.
+
+Please mark each item **Approved** (keep it) or **Revert** (put it back the old way).
+
+## Wording
+
+### 1. Share buttons removed *(proposed)*
+
+**What changed:** The coloured share bar on About and Training (Facebook, LinkedIn, Twitter, Pinterest, Like) and the "Pin It" button that appears on pictures have gone.
+
+**Why:** On phones the "Share This" bar covers your text. Visitors can still share a page from their browser.
+
+**Approved / Revert:** ______________________
+
+### 2. A leftover map tool removed *(proposed)*
+
+**What changed:** Nothing you can see. Every page was asking for a map tool from an address that no longer exists, though no page has a map.
+
+**Approved / Revert:** ______________________
+
+### 3. Contact form *(proposed, new wording)*
+
+To be written once Joel has decided.
+
+### 4. Copyright line in the footer *(proposed, new wording)*
+
+To be written once Joel has decided.
+
+## Colours and look
+
+### 5. Darker link colour
+
+**What changed:** The orange link on the Training page ("Contact me today to find out how I can help your team.") is a darker shade of the same colour, and is underlined.
+
+**Why:** The original is very hard to read on white, and fails the standard accessibility guideline (WCAG AA).
+
+**Approved / Revert:** ______________________
+
+### 6. Titles over the photos *(proposed)*
+
+**What changed:** On the homepage, the photo is slightly darker behind the title. On Training, the title is dark instead of white.
+
+**Why:** White on these pale photos is hard to read.
+
+**Approved / Revert:** ______________________
+
+### 7. Icons redrawn *(proposed)*
+
+**What changed:** The four icons beside your services (arrows, key, heart, tick) become one arrow in the same maroon ring, echoing your logo. The LinkedIn icon in the menu is redrawn with plain letters.
+
+**Why:** The originals came from icon fonts that the new site does not need to load.
+
+**Approved / Revert:** ______________________
+
+### 8. Shorter lines of text *(proposed)*
+
+**What changed:** On a computer, the homepage introduction and the longer testimonials no longer run the full width of the page.
+
+**Why:** Very long lines are tiring to read.
+
+**Approved / Revert:** ______________________
+
+### 9. Heading sizes and spacing
+
+**What changed:** Headings are very slightly smaller on phones, with a little more room between lines when they wrap. Spacing between sections is now even.
+
+**Approved / Revert:** ______________________
+
+## Getting around
+
+### 10. The menu stays on screen on phones
+
+**What changed:** The top bar now stays in view as you scroll, as it already does on a computer. "Contact" is always visible beside the menu button. The page you are on is underlined.
+
+**Why:** LinkedIn and "Let’s Talk" are the routes to you, so they should be one tap away.
+
+**Approved / Revert:** ______________________
+
+### 11. "Contact" is no longer highlighted on the homepage
+
+**What changed:** The old homepage highlighted both "Home" and "Contact". Now only "Home" is.
+
+**Approved / Revert:** ______________________
+
+### 12. "Back to top" button
+
+**What changed:** The grey tab at the right edge becomes a round maroon button at the bottom right.
+
+**Approved / Revert:** ______________________
+
+## Images
+
+### 13. Image descriptions and a website icon
+
+**What changed:** Meaningful images have a short written description, which only screen readers and search engines use. Please check the list in docs/alt-text-review.md. Browser tabs will also show a small icon taken from your logo *(which part: proposed)*.
+
+**Why:** The old site had neither.
+
+**Approved / Revert:** ______________________
+
+## Questions for you
+
+### 14. Where should these testimonial links go?
+
+Ruth Hallam, Mark Collins and Sarah Wolfe's names all link to Richard Agnew's website, richardagnew.co.uk. John Turner's links to simplyorganise.co.uk, which shows a security warning. They are copied as they were. Please send the right addresses, or say which names should have no link.
+
+**Answer:** ______________________
+
+### 15. Descriptions for search engines
+
+No page has the short summary that Google can show under a search result. Nothing has been added, because it would be new wording. If you would like some, Joel can add them.
+
+---
+
+*To change anything, tell Joel the item number.*

@@ -47,7 +47,19 @@ The matching ss_homepage decision number is in square brackets. Where a decision
 
 ### Specific to this site
 
-Starts at D15.
+Decided in planning, 2026-12-20. Points still waiting for Joel are in docs/plan.md §9 and are not recorded here.
+
+- **D15. Fixed header** (applies D7, D9, D10). One row, logo left and nav right, `position: fixed` at every width, transparent at rest and near-white once scrolled. It shrinks on scroll without moving the page. There is no top bar, so the revealing-bar half of D7 is dropped. No shadow at rest, `--shadow-nav-scrolled` once scrolled. `--nav-h` is the height of the scrolled header.
+- **D16. Mobile header** [D36]. Below 981px the hamburger sits at the right-hand edge, and "Contact" is always visible just left of it and left out of the panel. Tap targets are at least 44px. The header stays on screen, unlike the live site.
+- **D17. Active item is pages only** (applies D8) [D23]. "Contact" links to an anchor and is never marked as current. No scroll-spy.
+- **D18. One `<h1>` per page** [D18]. "Let’s Talk", the four service titles and "Bespoke training" become `<h2>`, styled to look as they do now. Structural only; no text changes.
+- **D19. Link colour** (applies D4). The orange link `#edb059` (1.92:1) becomes the same-hue `--color-link` in docs/design-tokens.md §2. Links in text are underlined.
+- **D20. URLs not rebuilt.** The four empty category archives, `/feed/` and the WordPress attachment pages are left to 404. www redirects to the apex through GitHub Pages.
+- **D21. Internal links** are root-relative; every "Contact" link goes to `/#contact`.
+- **D22. Page width.** The gutter is `min(10vw, 135px)` and the content at most 1080px, which is the live site's 80% rule at every width.
+- **D23. No Markdown.** The site has no posts, so there is no content collection. D2 applies only to dropping empty paragraphs and stray trailing line breaks.
+- **D24. Verification** [D24]. `npm run build` then `npm run verify-text` after every build; the script's EXPECTED list names every deliberate text difference and nothing else.
+- **D25. Dormant decisions.** D12 (no outlined cards) and D14 (no copyright line) apply only if such elements are added.
 
 ## Git workflow
 - All changes are made on a descriptively named branch, never directly on main.
@@ -58,7 +70,7 @@ Starts at D15.
 - docs/inventory.md: every page URL and how it was found
 - docs/media-manifest.md: every image and where it is used
 - MISSING-MEDIA.md: images that could not be retrieved
-- docs/design-tokens.md and docs/plan.md: token values, component plan, URL map and open questions (design-tokens.md is written in planning)
-- docs/alt-text-review.md and docs/client-signoff.md: written during the build, for the client
+- docs/design-tokens.md and docs/plan.md: token values, component plan, URL map and open questions
+- docs/alt-text-review.md and docs/client-signoff.md: for the client; drafted in planning, finished during the build
 - reference/: captured HTML, CSS and screenshots of the live site
 - ISSUES.md: problems found in the source content
