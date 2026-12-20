@@ -18,27 +18,28 @@ const server = http.createServer((req, res) => {
   res.writeHead(200, { 'content-type': types[path.extname(p)] || 'application/octet-stream' });
   createReadStream(p).pipe(res);
 });
-await new Promise((r) => server.listen(4321, r));
+await new Promise((r) => server.listen(0, r));
+const PORT = server.address().port;
 
 const browser = await chromium.launch();
 const pages = process.argv.slice(2);
 const errors = [];
 for (const route of pages) {
-  for (const width of WIDTHS) {
+  await Promise.all(WIDTHS.map(async (width) => {
     const page = await browser.newPage({ viewport: { width, height: 900 } });
     page.on('pageerror', (e) => errors.push(`${route} ${width}: ${e.message}`));
     page.on('console', (m) => { if (m.type() === 'error') errors.push(`${route} ${width} console: ${m.text()}`); });
-    await page.goto(`http://localhost:4321${route}`, { waitUntil: 'networkidle' });
+    await page.goto(`http://localhost:${PORT}${route}`, { waitUntil: 'networkidle' });
 
     // Scroll the whole page so lazily-loaded images are fetched before the
     // full-page screenshot, then wait for them all to decode.
     await page.evaluate(async () => {
       const step = window.innerHeight;
       for (let y = 0; y < document.body.scrollHeight; y += step) {
-        window.scrollTo(0, y);
+        window.scrollTo({ top: y, behavior: 'instant' });
         await new Promise((r) => setTimeout(r, 60));
       }
-      window.scrollTo(0, 0);
+      window.scrollTo({ top: 0, behavior: 'instant' });
       await Promise.all(
         [...document.images].filter((i) => !i.complete).map((i) => i.decode().catch(() => {})),
       );
@@ -50,7 +51,7 @@ for (const route of pages) {
     await page.screenshot({ path: `${OUT}/${name}-${width}.png`, fullPage: true });
     console.log(`${name}-${width}  overflow=${overflow}px`);
     await page.close();
-  }
+  }));
 }
 if (errors.length) console.log('\nERRORS:\n' + errors.join('\n'));
 await browser.close();
