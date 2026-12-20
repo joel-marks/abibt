@@ -7,7 +7,7 @@ Logged 2026-12-20 during capture. Nothing is fixed (CLAUDE.md rules 1 and 2). Qu
 2. "John Turner" links to https://simplyorganise.co.uk/, which presents a self-signed certificate (browsers will warn); over http it returns 404.
 3. "Richard Agnew" links to http, not https (it redirects).
 4. The "Contact" menu item links to `http://abiboughtonthomas.com#contact` (http, no slash). The Training page link uses `https://abiboughtonthomas.com/#contact`.
-5. LinkedIn is linked two ways: `https://www.linkedin.com/in/abiboughtonthomas/` (menu) and `https://linkedin.com/in/abiboughtonthomas/` ("LinkedIn contact" button).
+5. LinkedIn is linked two ways: `https://www.linkedin.com/in/abiboughtonthomas/` (menu) and `https://linkedin.com/in/abiboughtonthomas/` (the contact sentence; on the live site, the "LinkedIn contact" button).
 6. The share sidebar (About, Training) has `href="#"` and `href=""` links that work only with JavaScript.
 7. Every page loads Leaflet 0.7.3 from `cdn.leafletjs.com` over http. The domain no longer resolves, and no map is shown anywhere.
 
@@ -45,4 +45,4 @@ Logged 2026-12-20 during capture. Nothing is fixed (CLAUDE.md rules 1 and 2). Qu
 30. Colours changed for contrast, in case the client wants them back (CLAUDE.md D4, D19, D32): the Training link, the Training title, and the darker photo behind the homepage title. See docs/client-signoff.md #5 and #6.
 31. The favicon (the logo's feathers) is new; the live site has none (#25). See docs/client-signoff.md #13.
 32. The pages announce a large preview image to social networks (`twitter:card`), but none is named. Copied as it was.
-33. There is still no contact form, so #20 stands until Abi's OpenSendForm snippet arrives (CLAUDE.md D26).
+33. A contact form has been added (CLAUDE.md D26, D35), which answers #20. The site has no privacy notice; one is recommended (docs/client-signoff.md #3).
