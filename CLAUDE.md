@@ -69,6 +69,7 @@ Decided in planning, 2026-12-20. D26 to D34 are Joel's answers to the questions 
 - **D32. Hero titles** (applies D4) *(scoped exception to rule 4)*. Home: white title over a gradient of 25% black that fades out above it. Training: `--color-heading` title, no shadow, on the washed photo.
 - **D33. LinkedIn menu mark.** "in" in a rounded square, CSS only and `aria-hidden`; the link's accessible name is "LinkedIn".
 - **D34. Service marks** [D28, D35]. One mark for all four service lists: the CSS-drawn arrow in a maroon ring (`ArrowCircle`, `tone="outlined"`).
+- **D38. Footer credit** (changes D27) *(new visible text, approved)*. Joel, 2026-12-20: footer credit, linked to Joel's LinkedIn. The footer line ends " | web services Joel Marks"; "Joel Marks" links to `https://www.linkedin.com/in/joelbmarks/` in a new tab, white, underlined on hover.
 
 ## Git workflow
 - All changes are made on a descriptively named branch, never directly on main.

@@ -2,7 +2,7 @@
  * Site-wide content: the chrome's copy and links.
  *
  * Every string here is verbatim from reference/html/ (CLAUDE.md rule 1), apart
- * from the copyright line, which is new (D14, D27).
+ * from the copyright line, which is new (D14, D27, D38).
  */
 import type { NavItem } from '../components/chrome/PrimaryNav.astro';
 
@@ -29,5 +29,8 @@ export const navItems: NavItem[] = [
 export const MENU_LABEL = 'Menu';
 export const TOP_LABEL = 'Back to top';
 
-/** The year is derived at build time (D14). */
-export const copyright = `© ${new Date().getFullYear()} ${SITE_NAME}`;
+/** The year is derived at build time (D14). The credit links to Joel (D38). */
+export const copyright = {
+  lead: `© ${new Date().getFullYear()} ${SITE_NAME} | web services `,
+  credit: { text: 'Joel Marks', href: 'https://www.linkedin.com/in/joelbmarks/' },
+};

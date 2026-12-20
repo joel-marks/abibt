@@ -57,8 +57,9 @@ const EXPECTED = {
   added: [
     // Accessibility addition, visible only on keyboard focus (docs/plan.md §5).
     { text: 'Skip to content', count: 1 },
-    // Copyright line (D14, D27).
-    { text: `© ${new Date().getFullYear()} Abi Boughton-Thomas`, count: 1 },
+    // Copyright line and credit, split into two nodes by the link (D14, D27, D38).
+    { text: `© ${new Date().getFullYear()} Abi Boughton-Thomas | web services`, count: 1 },
+    { text: 'Joel Marks', count: 1 },
   ],
   /** On the live site, not in the build. */
   removed: [

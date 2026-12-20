@@ -34,6 +34,12 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 
 **What changed:** The dark bar at the bottom of each page was empty. It now says "© 2026 Abi Boughton-Thomas". The year updates whenever the site is republished. The bar is a little taller to fit it, and taller again on phones so that the "back to top" button never covers the words.
 
+### 18. Web services credit in the footer *(new wording)*
+
+**What changed:** The line at the bottom of each page (item 4) now ends "| web services Joel Marks". "Joel Marks" is a link to Joel's LinkedIn page, which opens in a new tab.
+
+**Approved / Revert:** ______________________
+
 ## Colours and look
 
 ### 5. Darker link colour
