@@ -1,0 +1,21 @@
+---
+/**
+ * The site's one button treatment: outlined maroon, with a pale fill on hover.
+ * The live site's arrow that slides in on hover is dropped (docs/plan.md §2).
+ */
+interface Props {
+  href: string;
+  class?: string;
+}
+
+const { href, class: className } = Astro.props;
+---
+
+<div class={className}>
+  <a
+    href={href}
+    class="inline-block rounded-sm border-[length:var(--size-button-border)] border-accent-soft px-5 py-1.5 text-button font-medium text-accent-soft no-underline transition-colors duration-[var(--duration-chrome)] hover:bg-accent-wash"
+  >
+    <slot />
+  </a>
+</div>

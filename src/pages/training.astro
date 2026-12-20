@@ -1,0 +1,37 @@
+---
+/**
+ * Training.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Section from '../components/layout/Section.astro';
+import Hero from '../components/content/Hero.astro';
+import Prose from '../components/content/Prose.astro';
+import SectionHeading from '../components/content/SectionHeading.astro';
+
+import { images } from '../data/images';
+import { CONTACT_PATH } from '../data/site';
+---
+
+<BaseLayout title="Training | Abi Boughton-Thomas" path="/training/">
+  <Hero title="Training" image={images.mountains.src} treatment="wash" />
+
+  <Section width="prose">
+    <SectionHeading level={2} size="base-lg" class="mb-2">Bespoke training</SectionHeading>
+    <Prose>
+      <p>Available to facilitate a range of workshops on wellbeing related themes:</p>
+      <ul>
+        <li>Solution focused practice</li>
+        <li>Neuroscience informed stress resilience</li>
+        <li>Positive psychology interventions to boost wellbeing</li>
+        <li>Core coaching techniques</li>
+        <li>Creative coaching techniques</li>
+        <li>Anxiety management</li>
+        <li>Wellbeing at work</li>
+        <li>Creating rock solid habits</li>
+        <li>Work-life balance planning using neuroscience informed techniques</li>
+      </ul>
+      <p>Delivered by face to face or by Zoom and tailored for your organisation’s needs.</p>
+      <p><a href={CONTACT_PATH}>Contact me today to find out how I can help your team.</a></p>
+    </Prose>
+  </Section>
+</BaseLayout>

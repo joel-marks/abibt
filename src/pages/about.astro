@@ -1,0 +1,49 @@
+---
+/**
+ * About.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import LogoRow from '../components/content/LogoRow.astro';
+import Prose from '../components/content/Prose.astro';
+import SectionHeading from '../components/content/SectionHeading.astro';
+import TextImageSection from '../components/content/TextImageSection.astro';
+
+import { images } from '../data/images';
+---
+
+<BaseLayout title="About Me | Abi Boughton-Thomas" path="/about/">
+  <TextImageSection
+    heading="About Me"
+    headingLevel={1}
+    image={images.profile.src}
+    imageAlt={images.profile.alt}
+    imageSide="right"
+    paddingTop="header"
+  >
+    <Prose>
+      <p>We are all capable of increasing the amount of peace, meaning and satisfaction in our lives – but sometimes we need support on our journey, someone to listen empathically and facilitate a dialogue that helps us find clarity, direction and build momentum. I have always been fascinated by research into resilience and happiness, evidenced-based ways to promote positive growth.&nbsp; On my journey, I’ve also acquired some perspectives on the relationship between our thoughts, feelings and actions that have resulted in greater peace of mind with less striving. I’m fascinated by all our ways of knowing – what happens when we listen to our emotions, intuition, sensations.</p>
+      <p>Like many of us, I am constantly aware of the need to balance work, study, leisure and family life – my resilience and energy are shored up through a combination of organisation skills, mindfulness, exercise, nutrition, and knowing what I love to do and giving it time and space – reading, cooking, creating and lots of time in green spaces. Your answers to life challenges may be different – let’s explore them.</p>
+    </Prose>
+
+    <div class="my-[var(--space-testimonial-y)]">
+      <LogoRow logos={[images.solutionsAcademy, images.emcc]} />
+    </div>
+
+    <SectionHeading level={2} size="2xl" class="mb-2">Qualifications</SectionHeading>
+    <Prose>
+      <ul>
+        <li>MSc Applied Positive Psychology and Coaching Psychology</li>
+        <li>Solutions Academy Coach Supervisor</li>
+        <li>Advanced Certificate in Solution Focused Practice</li>
+        <li>Level 3 certificate in Solution Focused Practice</li>
+        <li>Fusion Certified Therapeutic Coach (FCTC) – Therapeutic Coaching Diploma, Master Trainer, &amp; Mindfulness Based Mind Management Master Trainer</li>
+        <li>Clinical Anxiety Treatment Professional</li>
+        <li>Mindfulness and Meditation Teacher training</li>
+        <li>Certificate &amp; Cert HE Integrative Counselling</li>
+        <li>Member of the BPS special coaching group &amp; the UKASFP</li>
+        <li>EMCC Accredited Senior Practitioner</li>
+        <li>Insured and professionally supervised</li>
+      </ul>
+    </Prose>
+  </TextImageSection>
+</BaseLayout>
