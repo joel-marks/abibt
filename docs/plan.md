@@ -1,6 +1,6 @@
 # Plan
 
-Planned and built 2026-12-20. The questions in §9 are answered: all recommendations accepted, recorded as D26 to D34 in CLAUDE.md. The contact form is still to come (D26). Token values and contrast figures are in docs/design-tokens.md. "Reference" means ss_homepage. Decision numbers are this repo's unless marked ss_homepage.
+Planned and built 2026-12-20. The questions in §9 are answered: all recommendations accepted, recorded as D26 to D34 in CLAUDE.md. The contact form (D26) was added afterwards (D35). Token values and contrast figures are in docs/design-tokens.md. "Reference" means ss_homepage. Decision numbers are this repo's unless marked ss_homepage.
 
 ## 1. Pages and sections
 

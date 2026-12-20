@@ -24,11 +24,13 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 
 ### 3. Contact form *(new wording)*
 
-**Contact form: waiting for Abi's OpenSendForm snippet.** Until it arrives there is no form on the site, and "LinkedIn contact" is still the only way to reach you.
+**What changed:** A short form sits under the "LinkedIn contact" button in "Let’s Talk". It has three boxes, "Name", "Email Address" and "Message", and a "Submit" button. All three must be filled in. The messages shown after sending, or if something goes wrong, and the spam check are supplied by the form service, OpenSendForm.
 
-**What will change:** A short form will go under the "LinkedIn contact" button in "Let’s Talk", with the labels "Name", "Email Address", "Message" and a "Submit" button.
+**Why:** Someone without a LinkedIn account had no way to contact you.
 
-**Why:** Someone without a LinkedIn account has no way to contact you now.
+**Privacy notice recommended:** The form collects names and email addresses, and the site has no privacy notice. We recommend adding a short one saying what you collect, why, who processes it (OpenSendForm, and Cloudflare for the spam check) and how long you keep it. Nothing has been written for you.
+
+**Approved / Revert:** ______________________
 
 ### 4. Copyright line in the footer *(new wording)*
 

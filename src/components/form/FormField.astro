@@ -1,0 +1,43 @@
+---
+/**
+ * One field: the placeholder is what shows, and a visually hidden label gives
+ * it an accessible name (CLAUDE.md D35).
+ */
+interface Props {
+  type: 'text' | 'email' | 'textarea';
+  name: string;
+  id: string;
+  label: string;
+  placeholder: string;
+  required?: boolean;
+  rows?: number;
+  autocomplete?: string;
+}
+
+const { type, name, id, label, placeholder, required = false, rows = 6, autocomplete } = Astro.props;
+
+const field = [
+  'w-full rounded-sm border-[length:var(--size-field-border)] border-border bg-field px-4 py-3',
+  'font-body text-body text-fg placeholder:text-fg',
+];
+---
+
+<div>
+  <label for={id} class="sr-only">{label}</label>
+
+  {
+    type === 'textarea' ? (
+      <textarea id={id} name={name} rows={rows} placeholder={placeholder} required={required} class:list={field} />
+    ) : (
+      <input
+        type={type}
+        id={id}
+        name={name}
+        placeholder={placeholder}
+        required={required}
+        autocomplete={autocomplete}
+        class:list={field}
+      />
+    )
+  }
+</div>

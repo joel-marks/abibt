@@ -237,7 +237,7 @@ Resets, breakpoints, reduced-motion block, arrow and burger tokens are copied fr
 }
 ```
 
-The form tokens (`--color-field`, `--color-border`, `--color-error`) are added only if question 1 is a yes.
+The contact form's tokens (CLAUDE.md D35): `--color-field` `#ffffff`, `--color-border` `#8e4b5c`, `--color-error` `#b3261e`, `--size-field-border` 1px, `--space-field` 16px.
 
 ## How these were measured
 

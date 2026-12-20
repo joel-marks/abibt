@@ -74,6 +74,11 @@
 
   --color-surface: #ffffff;
   --color-surface-sunken: #f2f2f2;
+  /* Contact form (CLAUDE.md D35). The border is the button's maroon, so a
+   * field stands out from the grey section; the error red passes AA on it. */
+  --color-field: #ffffff;
+  --color-border: #8e4b5c;
+  --color-error: #b3261e;
   --color-header-scrolled: rgb(255 255 255 / 0.97);
   --color-header-mobile: rgb(255 255 255 / 0.95);
   --color-hero-wash: rgb(255 255 255 / 0.51);
@@ -135,6 +140,8 @@
   --space-burger-gap: 5px;
   --size-panel-border: 3px;
   --size-button-border: 2px;
+  --size-field-border: 1px;
+  --space-field: 16px;
 
   /* Radii */
   --radius-sm: 3px;

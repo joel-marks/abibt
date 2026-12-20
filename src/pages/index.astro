@@ -13,6 +13,7 @@ import Hero from '../components/content/Hero.astro';
 import Prose from '../components/content/Prose.astro';
 import SectionHeading from '../components/content/SectionHeading.astro';
 import TestimonialGrid from '../components/cards/TestimonialGrid.astro';
+import ContactForm, { type Field } from '../components/form/ContactForm.astro';
 
 import { images } from '../data/images';
 import { LINKEDIN_BUTTON_URL } from '../data/site';
@@ -63,6 +64,14 @@ const longTestimonials = [
     href: 'http://richardagnew.co.uk',
     image: images.avatarSarah,
   },
+];
+
+/* New wording, approved (CLAUDE.md D26). The snippet has no name field; it is
+ * added here (D35). */
+const contactFields: Field[] = [
+  { type: 'text', name: 'name', id: 'contact-name', label: 'Name', placeholder: 'Name', required: true, autocomplete: 'name' },
+  { type: 'email', name: 'email', id: 'contact-email', label: 'Email Address', placeholder: 'Email Address', required: true, autocomplete: 'email' },
+  { type: 'textarea', name: 'message', id: 'contact-message', label: 'Message', placeholder: 'Message', required: true },
 ];
 
 const services = [
@@ -169,6 +178,14 @@ const services = [
           <p>Contact me directly on LinkedIn.</p>
         </Prose>
         <Button href={LINKEDIN_BUTTON_URL} class="mt-[var(--space-module)]">LinkedIn contact</Button>
+        {/* Abi's own key, from docs/form-snippet.html (D35). */}
+        <ContactForm
+          formKey="osf_e0c809f4f8a7c780bba4c6672107e43b"
+          serviceUrl="https://app.opensendform.com"
+          fields={contactFields}
+          submitLabel="Submit"
+          class="mt-[var(--space-module)]"
+        />
       </Col>
     </Row>
   </Section>

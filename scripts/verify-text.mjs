@@ -59,6 +59,11 @@ const EXPECTED = {
     { text: 'Skip to content', count: 1 },
     // Copyright line (D14, D27).
     { text: `© ${new Date().getFullYear()} Abi Boughton-Thomas`, count: 1 },
+    // Contact form: hidden field labels and the button (D26, D35).
+    { text: 'Name', count: 1, pages: ['home'] },
+    { text: 'Email Address', count: 1, pages: ['home'] },
+    { text: 'Message', count: 1, pages: ['home'] },
+    { text: 'Submit', count: 1, pages: ['home'] },
   ],
   /** On the live site, not in the build. */
   removed: [

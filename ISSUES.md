@@ -45,4 +45,4 @@ Logged 2026-12-20 during capture. Nothing is fixed (CLAUDE.md rules 1 and 2). Qu
 30. Colours changed for contrast, in case the client wants them back (CLAUDE.md D4, D19, D32): the Training link, the Training title, and the darker photo behind the homepage title. See docs/client-signoff.md #5 and #6.
 31. The favicon (the logo's feathers) is new; the live site has none (#25). See docs/client-signoff.md #13.
 32. The pages announce a large preview image to social networks (`twitter:card`), but none is named. Copied as it was.
-33. There is still no contact form, so #20 stands until Abi's OpenSendForm snippet arrives (CLAUDE.md D26).
+33. A contact form has been added (CLAUDE.md D26, D35), which answers #20. The site has no privacy notice; one is recommended (docs/client-signoff.md #3).
