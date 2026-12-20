@@ -60,11 +60,24 @@ const EXPECTED = {
     // Copyright line and credit, split into two nodes by the link (D14, D27, D38).
     { text: `© ${new Date().getFullYear()} Abi Boughton-Thomas | web services`, count: 1 },
     { text: 'Joel Marks', count: 1 },
+    // Contact form: hidden field labels and the button (D26, D35).
+    { text: 'Name', count: 1, pages: ['home'] },
+    { text: 'Email Address', count: 1, pages: ['home'] },
+    { text: 'Message', count: 1, pages: ['home'] },
+    { text: 'Submit', count: 1, pages: ['home'] },
+    // The contact sentence, split into three nodes by its link (D36).
+    { text: 'Contact me using the form below or directly on', count: 1, pages: ['home'] },
+    { text: 'LinkedIn', count: 1, pages: ['home'] },
+    { text: '.', count: 1, pages: ['home'] },
   ],
   /** On the live site, not in the build. */
   removed: [
     // Divi's hidden label for the mobile menu; the button has its own name.
     { text: 'Select Page', count: 1 },
+    // Reworded now that the form works (D36).
+    { text: 'Contact me directly on LinkedIn.', count: 1, pages: ['home'] },
+    // The button; the contact sentence carries its link now (D37).
+    { text: 'LinkedIn contact', count: 1, pages: ['home'] },
     // The service icons: letters in an icon font (D34).
     { text: '1', count: 1, pages: ['home'] },
     { text: '\ue001', count: 1, pages: ['home'] },

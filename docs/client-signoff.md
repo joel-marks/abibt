@@ -24,15 +24,35 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 
 ### 3. Contact form *(new wording)*
 
-**Contact form: waiting for Abi's OpenSendForm snippet.** Until it arrives there is no form on the site, and "LinkedIn contact" is still the only way to reach you.
+**What changed:** A short form sits under the text in "Let’s Talk". It has three boxes, "Name", "Email Address" and "Message", and a "Submit" button. All three must be filled in. The messages shown after sending, or if something goes wrong, and the spam check are supplied by the form service, OpenSendForm.
 
-**What will change:** A short form will go under the "LinkedIn contact" button in "Let’s Talk", with the labels "Name", "Email Address", "Message" and a "Submit" button.
+**Why:** Someone without a LinkedIn account had no way to contact you.
 
-**Why:** Someone without a LinkedIn account has no way to contact you now.
+**Privacy notice recommended:** The form collects names and email addresses, and the site has no privacy notice. We recommend adding a short one saying what you collect, why, who processes it (OpenSendForm, and Cloudflare for the spam check) and how long you keep it. Nothing has been written for you.
+
+**Approved / Revert:** ______________________
 
 ### 4. Copyright line in the footer *(new wording)*
 
 **What changed:** The dark bar at the bottom of each page was empty. It now says "© 2026 Abi Boughton-Thomas". The year updates whenever the site is republished. The bar is a little taller to fit it, and taller again on phones so that the "back to top" button never covers the words.
+
+### 16. Sentence above the contact form *(new wording)*
+
+**Old:** "Contact me directly on LinkedIn."
+
+**New:** "Contact me using the form below or directly on LinkedIn."
+
+**What changed:** The sentence now mentions the form. "LinkedIn" in it is a link to the same page as the old "LinkedIn contact" button (item 17), in a slightly darker orange than the Training link so that it is readable on grey.
+
+**Approved / Revert:** ______________________
+
+### 17. "LinkedIn contact" button removed *(wording)*
+
+**Old:** A button reading "LinkedIn contact" under the text in "Let’s Talk".
+
+**New:** No button. "LinkedIn" in the sentence above the form is the link.
+
+**Why:** Joel's request: the sentence now carries the LinkedIn link.
 
 ### 18. Web services credit in the footer *(new wording)*
 
@@ -96,9 +116,9 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 
 **Approved / Revert:** ______________________
 
-### 12. "Back to top" button and "LinkedIn contact"
+### 12. "Back to top" button
 
-**What changed:** The grey tab at the right edge becomes a round maroon button at the bottom right. "LinkedIn contact" looks the same, but an arrow no longer slides in when you point at it.
+**What changed:** The grey tab at the right edge becomes a round maroon button at the bottom right.
 
 **Approved / Revert:** ______________________
 

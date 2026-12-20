@@ -15,7 +15,7 @@ export const CONTACT_PATH = '/#contact';
 
 /** The live site has two forms of this address (ISSUES.md #5); both are kept. */
 export const LINKEDIN_NAV_URL = 'https://www.linkedin.com/in/abiboughtonthomas/';
-export const LINKEDIN_BUTTON_URL = 'https://linkedin.com/in/abiboughtonthomas/';
+export const LINKEDIN_CONTACT_URL = 'https://linkedin.com/in/abiboughtonthomas/';
 
 export const navItems: NavItem[] = [
   { label: 'Home', href: '/' },

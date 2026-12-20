@@ -1,0 +1,55 @@
+---
+/**
+ * The contact form, submitted through OpenSendForm (CLAUDE.md D26, D35).
+ *
+ * osf.js upgrades the form in place: it submits with fetch, loads and renders
+ * Cloudflare Turnstile, shows success and error states, and blocks a double
+ * submit. Without it the form still POSTs natively to `action`. Its output is
+ * styled in src/styles/osf.css. The script tag lives here, so only pages that
+ * render this component load it.
+ *
+ * The key is a public form identifier, not a secret.
+ */
+import FormField from './FormField.astro';
+import Button from '../content/Button.astro';
+import '../../styles/osf.css';
+
+export interface Field {
+  type: 'text' | 'email' | 'textarea';
+  name: string;
+  id: string;
+  label: string;
+  placeholder: string;
+  required?: boolean;
+  autocomplete?: string;
+}
+
+interface Props {
+  /** OpenSendForm public form key. */
+  formKey: string;
+  /** OpenSendForm origin. */
+  serviceUrl: string;
+  fields: Field[];
+  submitLabel: string;
+  class?: string;
+}
+
+const { formKey, serviceUrl, fields, submitLabel, class: className } = Astro.props;
+---
+
+<form
+  action={`${serviceUrl}/v1/form/${formKey}/submit`}
+  method="post"
+  data-osf-key={formKey}
+  data-osf-url={serviceUrl}
+  class:list={['flex flex-col gap-[var(--space-field)]', className]}
+>
+  {fields.map((field) => <FormField {...field} />)}
+
+  {/* Honeypot, exactly as OpenSendForm specifies it. */}
+  <input type="text" name="_osf_hp" style="display:none" aria-hidden="true" tabindex="-1" autocomplete="off">
+
+  <Button type="submit">{submitLabel}</Button>
+</form>
+
+<script is:inline src={`${serviceUrl}/embed/osf.js?v=0.2.1`} defer></script>
