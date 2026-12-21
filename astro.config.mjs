@@ -2,8 +2,10 @@
 import { defineConfig, fontProviders } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 
-/** @type {['latin', 'latin-ext']} */
-const subsets = ['latin', 'latin-ext'];
+/** Every character on the site is in `latin`. Add 'latin-ext' if a name such as
+ * "Łukasz" is ever published (CLAUDE.md D42).
+ * @type {['latin']} */
+const subsets = ['latin'];
 
 /** Shared by both Raleway entries: Astro merges families that agree on these. */
 const raleway = {
@@ -24,6 +26,7 @@ export default defineConfig({
   trailingSlash: 'always',
   build: { format: 'directory' },
   compressHTML: true,
+
 
   // Fonts are downloaded and served from this origin at build time, with no
   // runtime request to Google (CLAUDE.md, locked stack). Weights are only those

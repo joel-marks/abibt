@@ -1,21 +1,24 @@
 ---
-/** Accreditation badges: stacked on phones, side by side from 768px. */
+/**
+ * Accreditation badges: stacked on phones, side by side from 768px. The files
+ * are small and flat-coloured, and resampling makes them bigger, so they are
+ * served at their own size.
+ */
 import { Image } from 'astro:assets';
+import { GRAPHIC_QUALITY } from '../../data/images';
 
 interface Props {
   logos: { src: ImageMetadata; alt: string }[];
-  /** Largest rendered width of one logo, in CSS pixels. */
-  logoWidth?: number;
 }
 
-const { logos, logoWidth = 285 } = Astro.props;
+const { logos } = Astro.props;
 ---
 
 <ul class="m-0 grid list-none grid-cols-1 items-start gap-x-[var(--space-col-x)] gap-y-[var(--space-module)] p-0 md:grid-cols-2">
   {
     logos.map((logo) => (
       <li class="min-w-0">
-        <Image src={logo.src} alt={logo.alt} width={logoWidth} densities={[1, 2]} class="w-[var(--size-badge)]" />
+        <Image src={logo.src} alt={logo.alt} quality={GRAPHIC_QUALITY} class="w-[var(--size-badge)]" />
       </li>
     ))
   }

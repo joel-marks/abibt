@@ -6,7 +6,9 @@
  * evidence for each. Components reference tokens only.
  */
 
-@import 'tailwindcss';
+/* Only src/ is scanned for class names, so that words in docs/ and reference/ do
+ * not become CSS. */
+@import 'tailwindcss' source('..');
 
 @theme {
   /* Reset: drop Tailwind's default palette, type scale and breakpoints so only

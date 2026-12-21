@@ -10,6 +10,7 @@ import logo from '../../assets/images/Abi-full-logo-600px.png';
 import Container from '../layout/Container.astro';
 import PrimaryNav, { type NavItem } from './PrimaryNav.astro';
 import MobileNav from './MobileNav.astro';
+import { GRAPHIC_QUALITY } from '../../data/images';
 import { CONTACT_PATH, SITE_NAME } from '../../data/site';
 
 interface Props {
@@ -24,7 +25,16 @@ const { nav, currentPath, menuLabel } = Astro.props;
 <Container width="wide">
   <div class="bar flex items-center justify-between">
     <a href="/" class="flex min-h-[var(--size-tap)] flex-none items-center">
-      <Image src={logo} alt={SITE_NAME} class="logo" loading="eager" />
+      {/* No size between these two: resampling the flat colours makes a bigger file. */}
+      <Image
+        src={logo}
+        alt={SITE_NAME}
+        widths={[247, 600]}
+        sizes="(min-width: 981px) 247px, 144px"
+        quality={GRAPHIC_QUALITY}
+        class="logo"
+        loading="eager"
+      />
     </a>
 
     <nav aria-label="Primary" class="hidden lg:block">

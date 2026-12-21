@@ -14,6 +14,7 @@ import SiteHeader from '../components/chrome/SiteHeader.astro';
 import SiteFooter from '../components/chrome/SiteFooter.astro';
 import BackToTop from '../components/chrome/BackToTop.astro';
 
+import { PHOTO_QUALITY } from '../data/images';
 import { SITE_NAME, SITE_LOCALE, navItems, copyright, MENU_LABEL, TOP_LABEL } from '../data/site';
 
 interface Props {
@@ -40,7 +41,7 @@ const share = await getImage({
   height: shareImage.wide ? 630 : 1200,
   fit: 'cover',
   format: 'jpg',
-  quality: 75,
+  quality: PHOTO_QUALITY,
 });
 const shareUrl = new URL(share.src, Astro.site).href;
 ---

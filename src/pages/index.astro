@@ -19,7 +19,7 @@ import Handshake from '../assets/icons/handshake.svg';
 import Heart from '../assets/icons/heart.svg';
 import RocketLaunch from '../assets/icons/rocket-launch.svg';
 
-import { images } from '../data/images';
+import { images, PHOTO_QUALITY } from '../data/images';
 import { LINKEDIN_CONTACT_URL, LINKEDIN_NAV_URL, SITE_NAME } from '../data/site';
 
 const shortTestimonials = [
@@ -191,8 +191,10 @@ const jsonLd = {
         <Image
           src={images.headshot.src}
           alt={images.headshot.alt}
-          width={172}
-          densities={[1, 2, 3]}
+          width={430}
+          widths={[143, 215, 286, 430, 660]}
+          sizes="(min-width: 981px) 143px, 23vw"
+          quality={PHOTO_QUALITY}
           class="mx-auto w-[var(--size-portrait-lg)] rounded-pill"
         />
       </Col>

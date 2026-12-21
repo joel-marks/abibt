@@ -8,6 +8,7 @@
  * out just above it. `wash`: dark title over a photo lightened with white.
  */
 import { Image } from 'astro:assets';
+import { PHOTO_QUALITY } from '../../data/images';
 import Container from '../layout/Container.astro';
 import SectionHeading from './SectionHeading.astro';
 
@@ -30,7 +31,9 @@ const coverWidth = Math.round((tallest * image.width) / image.height);
   <Image
     src={image}
     alt=""
-    widths={[768, 1440, 2126]}
+    width={2126}
+    widths={[480, 768, 1200, 1440, 1920, 2126]}
+    quality={PHOTO_QUALITY}
     sizes={`max(100vw, ${coverWidth}px)`}
     loading="eager"
     fetchpriority="high"

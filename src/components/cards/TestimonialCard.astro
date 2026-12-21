@@ -4,6 +4,7 @@
  * the name in bold underneath, linked if there is an address (CLAUDE.md D30).
  */
 import { Image } from 'astro:assets';
+import { PHOTO_QUALITY } from '../../data/images';
 
 export interface Testimonial {
   /** One string per line: the live site breaks one quote with <br>. */
@@ -20,7 +21,7 @@ const { quote, attribution, href, image } = Astro.props;
 
 <figure class="m-0 grid grid-cols-1 gap-[var(--space-module)] md:grid-cols-[var(--size-portrait)_1fr]">
   <div class="portrait">
-    <Image src={image.src} alt={image.alt} width={90} height={90} fit="cover" densities={[1, 2, 3]} />
+    <Image src={image.src} alt={image.alt} width={90} height={90} fit="cover" densities={[1, 2, 3]} quality={PHOTO_QUALITY} />
   </div>
   <div class="max-w-[var(--measure-reading)]">
     <blockquote class="m-0">
