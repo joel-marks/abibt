@@ -7,12 +7,17 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Col from '../components/layout/Col.astro';
 import Row from '../components/layout/Row.astro';
 import Section from '../components/layout/Section.astro';
-import FeatureItem from '../components/content/FeatureItem.astro';
 import Hero from '../components/content/Hero.astro';
 import Prose from '../components/content/Prose.astro';
 import SectionHeading from '../components/content/SectionHeading.astro';
+import ServiceCard from '../components/cards/ServiceCard.astro';
 import TestimonialGrid from '../components/cards/TestimonialGrid.astro';
 import ContactForm, { type Field } from '../components/form/ContactForm.astro';
+
+import Compass from '../assets/icons/compass.svg';
+import Handshake from '../assets/icons/handshake.svg';
+import Heart from '../assets/icons/heart.svg';
+import RocketLaunch from '../assets/icons/rocket-launch.svg';
 
 import { images } from '../data/images';
 import { LINKEDIN_CONTACT_URL } from '../data/site';
@@ -44,7 +49,6 @@ const longTestimonials = [
       'I was feeling thoroughly overwhelmed when I started working with Abi. Life was busy, work was busy, I was running around all the time but getting nowhere! Abi helped me to stop and breathe; to focus on what is really important and to set new priorities and boundaries. I now have a plan and the confidence to stick to it… and to say ‘no’ when something doesn’t fit. Life is still hectic, but Abi has helped me to develop the skills and confidence to deal with it more calmly and with good humour. It sounds trite but she has honestly changed my life.',
     ],
     attribution: 'Ruth Hallam',
-    href: 'http://richardagnew.co.uk',
     image: images.ruthHallam,
   },
   {
@@ -52,7 +56,6 @@ const longTestimonials = [
       'I’ve seen a bunch of different mental health professionals over many years when I’ve had an immediate crisis with stress, anxiety or severe depression. Looking back on those interventions, they were a sticking plaster that helped me overcome that immediate issue, but didn’t address any root cause. Having chanced upon Abi, she immediately just kind of ‘got me’. Following our sessions, for the first time in my entire adult life I feel properly grounded. I am now understanding things that I feel have been just out of my reach for decades. With Abi’s guidance I am equipping myself with the knowledge and skills that I have always been missing. It feels a little bit like I was a caveman and Abi came along and said: “Have you heard of this thing called fire? This is how it works. It’s really good for keeping warm and cooking stuff. By the way there is something else that’s called a wheel, you might find that useful as well.” Thank you Abi.',
     ],
     attribution: 'Mark Collins',
-    href: 'http://richardagnew.co.uk',
     image: images.avatarMark,
   },
   {
@@ -60,7 +63,6 @@ const longTestimonials = [
       'I’ve been working with Abi for the last few months and what an amazing difference it has made to my life. Abi is such an amazing lady; so relaxed and understanding to any problem I come to her with, encouraging my ‘out of the box’ thinking; including explaining in a clear way as to how our mind works and why and how we can adapt to change this. We have worked through subjects like everyday family life, as well as pinpointing my business dreams/values and future targets. Recently I have been feeling a true sense of freedom, inspiration and total faith and care for myself, it feels wonderful! I would and have recommended Abi to friends and family, I also find myself referring to her all the times, including passing on her wisdom to my children! Thank you so much Abi! I cannot wait to see what we can achieve together in 2020!!!',
     ],
     attribution: 'Sarah Wolfe',
-    href: 'http://richardagnew.co.uk',
     image: images.avatarSarah,
   },
 ];
@@ -76,6 +78,7 @@ const contactFields: Field[] = [
 const services = [
   {
     title: 'Increase your self knowledge',
+    icon: Compass,
     items: [
       'Your strengths and stumbling blocks',
       'What brings you joy and peace',
@@ -85,6 +88,7 @@ const services = [
   },
   {
     title: 'Feel better, now',
+    icon: Heart,
     items: [
       'Learn techniques to regulate emotions and manage negative thought patterns',
       'Improve wellbeing in multiple aspects of your life',
@@ -94,6 +98,7 @@ const services = [
   },
   {
     title: 'Kickstart something exciting',
+    icon: RocketLaunch,
     items: [
       'Find a new career direction',
       'Write a book',
@@ -103,6 +108,7 @@ const services = [
   },
   {
     title: 'Services',
+    icon: Handshake,
     items: [
       'Coaching',
       'One to One or Group Coach Supervision',
@@ -141,20 +147,8 @@ const services = [
   </Section>
 
   <Section id="services">
-    <div class="grid grid-cols-1 gap-x-[var(--space-col-x)] gap-y-[var(--space-module)] md:grid-cols-2 lg:grid-cols-4">
-      {
-        services.map((service) => (
-          <FeatureItem title={service.title} headingLevel={2}>
-            <Prose>
-              <ul>
-                {service.items.map((item) => (
-                  <li>{item}</li>
-                ))}
-              </ul>
-            </Prose>
-          </FeatureItem>
-        ))
-      }
+    <div class="grid grid-cols-1 gap-[var(--space-module)] lg:auto-rows-fr lg:grid-cols-2">
+      {services.map((service) => <ServiceCard {...service} headingLevel={2} />)}
     </div>
   </Section>
 

@@ -1,6 +1,6 @@
 ---
 /**
- * Arrow in a circle, drawn in CSS (CLAUDE.md D13, D34). Decorative: it is always
+ * Arrow in a circle, drawn in CSS (CLAUDE.md D13). Decorative: it is always
  * `aria-hidden`, and the accessible name stays on the control around it.
  *
  * The arrow is a stem plus a chevron made from two pseudo-elements, so its
@@ -15,23 +15,19 @@
  */
 interface Props {
   direction?: 'up' | 'right' | 'down' | 'left';
-  size?: 'sm' | 'md';
-  /** `outlined` is a maroon ring and arrow with no fill. */
-  tone?: 'accent' | 'outlined';
 }
 
-const { direction = 'right', size = 'sm', tone = 'accent' } = Astro.props;
+const { direction = 'right' } = Astro.props;
 ---
 
-<span class={`circle circle-${size} tone-${tone}`} data-direction={direction} aria-hidden="true">
+<span class="circle" data-direction={direction} aria-hidden="true">
   <span class="arrow"></span>
 </span>
 
 <style>
   .circle {
-    --_size: var(--size-marker);
-    --_stroke: var(--size-arrow-stroke-sm);
-    --_bg: var(--color-accent);
+    --_size: var(--size-float);
+    --_stroke: var(--size-arrow-stroke);
 
     display: grid;
     place-items: center;
@@ -39,19 +35,8 @@ const { direction = 'right', size = 'sm', tone = 'accent' } = Astro.props;
     width: var(--_size);
     height: var(--_size);
     border-radius: var(--radius-pill);
-    background-color: var(--arrow-circle-bg, var(--_bg));
+    background-color: var(--arrow-circle-bg, var(--color-accent));
     color: var(--arrow-circle-fg, var(--color-on-accent));
-  }
-
-  .circle-md {
-    --_size: var(--size-float);
-    --_stroke: var(--size-arrow-stroke-md);
-  }
-
-  .tone-outlined {
-    --_bg: transparent;
-    --arrow-circle-fg: var(--color-accent);
-    border: var(--size-marker-border) solid var(--color-accent);
   }
 
   /* The arrow box is the ink box: --_w wide at the chevron tips, --_h from

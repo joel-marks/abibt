@@ -4,6 +4,7 @@
  * Every string here is verbatim from reference/html/ (CLAUDE.md rule 1), apart
  * from the copyright line, which is new (D14, D27, D38).
  */
+import LinkedinLogo from '../assets/icons/linkedin-logo-fill.svg';
 import type { NavItem } from '../components/chrome/PrimaryNav.astro';
 
 /** For metadata, the logo's alt text and the copyright line (CLAUDE.md D5). */
@@ -22,7 +23,7 @@ export const navItems: NavItem[] = [
   { label: 'About', href: '/about/' },
   { label: 'Training', href: '/training/' },
   { label: 'Contact', href: CONTACT_PATH },
-  { label: 'LinkedIn', href: LINKEDIN_NAV_URL, mark: 'in' },
+  { label: 'LinkedIn', href: LINKEDIN_NAV_URL, icon: LinkedinLogo },
 ];
 
 /** Accessible names; not visible text. */

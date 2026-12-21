@@ -1,10 +1,7 @@
 ---
 /**
  * A testimonial: round portrait left of the quote, above it on phones, with
- * the linked name in bold underneath.
- *
- * The links are the live site's own, including the wrong ones (ISSUES.md #1 to
- * #3, CLAUDE.md D30).
+ * the name in bold underneath, linked if there is an address (CLAUDE.md D30).
  */
 import { Image } from 'astro:assets';
 
@@ -12,7 +9,7 @@ export interface Testimonial {
   /** One string per line: the live site breaks one quote with <br>. */
   quote: string[];
   attribution: string;
-  href: string;
+  href?: string;
   image: { src: ImageMetadata; alt: string };
 }
 
@@ -32,7 +29,13 @@ const { quote, attribution, href, image } = Astro.props;
       </p>
     </blockquote>
     <figcaption class="mt-[var(--space-module)] leading-[var(--leading-quote)] font-bold">
-      <a href={href} target="_blank" rel="noopener" class="text-fg no-underline hover:underline">{attribution}</a>
+      {
+        href ? (
+          <a href={href} target="_blank" rel="noopener" class="text-fg no-underline hover:underline">{attribution}</a>
+        ) : (
+          attribution
+        )
+      }
     </figcaption>
   </div>
 </figure>

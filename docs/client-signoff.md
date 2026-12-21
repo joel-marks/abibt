@@ -80,7 +80,7 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 
 ### 7. Icons redrawn
 
-**What changed:** The four icons beside your services (arrows, key, heart, tick) become one arrow in the same maroon ring, echoing your logo. The LinkedIn icon in the menu is redrawn with plain letters.
+**What changed:** The four icons beside your services (arrows, key, heart, tick) become a compass, a heart, a rocket and a handshake, in the same maroon but without the ring. The LinkedIn icon in the menu is the standard LinkedIn logo from the same icon set (Phosphor, free to use).
 
 **Why:** The originals came from icon fonts that the new site does not need to load.
 
@@ -97,6 +97,14 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 ### 9. Heading sizes and spacing
 
 **What changed:** Headings are very slightly smaller on phones, with a little more room between lines when they wrap. Spacing between sections is now even, which puts "About Me" a little lower on its page and the testimonials a little closer together. On phones, the Training text uses the full width. An empty line in the middle of your qualifications list has gone.
+
+**Approved / Revert:** ______________________
+
+### 19. Services in four boxes
+
+**What changed:** Your four service lists ("Increase your self knowledge", "Feel better, now", "Kickstart something exciting" and "Services") are now in four equal outlined boxes, two by two on a computer and one above the other on a phone. They used to be four narrow columns. Every word is the same and in the same order.
+
+**Why:** The narrow columns broke the lines often and were hard to scan.
 
 **Approved / Revert:** ______________________
 
@@ -134,9 +142,19 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 
 ## Questions for you
 
-### 14. Where should these testimonial links go?
+### 14. Testimonial links
 
-Ruth Hallam, Mark Collins and Sarah Wolfe's names all link to Richard Agnew's website, richardagnew.co.uk. John Turner's links to simplyorganise.co.uk, which shows a security warning. They are copied as they were. Please send the right addresses, or say which names should have no link.
+**What changed:** Three names no longer have a link, because all three went to Richard Agnew's website by mistake. The names themselves look the same.
+
+| Name | Old address |
+|---|---|
+| Ruth Hallam | http://richardagnew.co.uk |
+| Mark Collins | http://richardagnew.co.uk |
+| Sarah Wolfe | http://richardagnew.co.uk |
+
+Richard Agnew's own link stays. So does John Turner's, to https://simplyorganise.co.uk/, which shows a security warning.
+
+**Questions:** If you have the right addresses for the three names, please send them. Should John Turner's link stay?
 
 **Answer:** ______________________
 

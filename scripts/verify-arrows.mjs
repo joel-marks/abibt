@@ -28,17 +28,13 @@ const PORT = server.address().port;
 
 const USES = [
   { name: 'back-to-top', route: '/', pick: 'site-to-top button', reveal: true },
-  { name: 'service-1', route: '/', pick: '#services [data-direction]', nth: 0, dark: true },
-  { name: 'service-2', route: '/', pick: '#services [data-direction]', nth: 1, dark: true },
-  { name: 'service-3', route: '/', pick: '#services [data-direction]', nth: 2, dark: true },
-  { name: 'service-4', route: '/', pick: '#services [data-direction]', nth: 3, dark: true },
 ];
 
-// The component supports all four directions; the site uses up and right.
+// The component supports all four directions; the site uses up.
 // Each variant is checked by turning the live circle to that direction.
-for (const base of USES.slice(0, 2)) {
+for (const base of USES.slice(0, 1)) {
   for (const dir of ['up', 'right', 'down', 'left']) {
-    if (dir === (base.name === 'back-to-top' ? 'up' : 'right')) continue;
+    if (dir === 'up') continue;
     USES.push({ ...base, name: `${base.name}-${dir}`, dir });
   }
 }
