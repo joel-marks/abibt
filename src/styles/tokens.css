@@ -6,7 +6,9 @@
  * evidence for each. Components reference tokens only.
  */
 
-@import 'tailwindcss';
+/* Only src/ is scanned for class names, so that words in docs/ and reference/ do
+ * not become CSS. */
+@import 'tailwindcss' source('..');
 
 @theme {
   /* Reset: drop Tailwind's default palette, type scale and breakpoints so only
@@ -103,7 +105,7 @@
   --space-nav-x: 26px;
   --space-nav-x-sm: 8px;
   --space-nav-underline-offset: 8px;
-  --space-marker-gap: 15px;
+  --space-card: clamp(20px, 5vw, 30px);
   --space-float: 20px;
   /* Photo above a hero title; includes the header, which lies over the photo.
    * `fade` is the part of it in which the home scrim fades in. */
@@ -121,20 +123,20 @@
   --size-portrait: 90px;
   --size-portrait-lg: 28%;
   --size-badge: 90%;
-  /* The arrow circle in front of a service list (CLAUDE.md D34). */
-  --size-marker: 46px;
-  --size-marker-border: 2px;
+  /* Service cards (CLAUDE.md D40). */
+  --size-card-icon: 36px;
+  --size-card-border: 1px;
   /* The CSS-drawn arrow inside a circle. Length and head width are ratios of
    * the circle; the optical shift is a ratio of the arrow length. */
-  --size-arrow-stroke-sm: 2px;
-  --size-arrow-stroke-md: 3px;
+  --size-arrow-stroke: 3px;
   --arrow-length-ratio: 0.5;
   --arrow-head-ratio: 0.3;
   --arrow-optical-shift: 0.02;
   --size-nav-underline: 2px;
-  /* The "in" mark (CLAUDE.md D33). */
+  /* The LinkedIn icon (CLAUDE.md D33). `mark` is the visible square, which
+   * fills 208 of the 256 units of a Phosphor icon's box. */
   --size-nav-mark: 20px;
-  --text-nav-mark: 14px;
+  --size-nav-icon: calc(var(--size-nav-mark) * 256 / 208);
   --size-float: 48px;
   --size-tap: 44px;
   --size-burger-w: 24px;

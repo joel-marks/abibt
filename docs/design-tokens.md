@@ -113,13 +113,13 @@ Hero titles have the shadow `0.08em 0.08em 0.08em` black at 64%: `--shadow-hero-
 | About 30px between modules | `--space-module` | Same |
 | 16px after paragraphs | `Prose` (1em) | Same |
 | 90px portrait, then 30px | `--size-portrait`, `--space-module` | |
-| 46px icon ring, 15px gap, 2px border | `--size-marker`, `--space-marker-gap`, `--size-marker-border` | |
+| 46px icon ring, 15px gap, 2px border | Dropped | Replaced by the service cards (D40): `--size-card-icon: 36px`, `--size-card-border: 1px`, `--space-card` |
 | 22px after each nav item | `--space-nav-x: 26px` | The visible gap: 22px plus the space between items |
 | Content is 80% of the window, at most 1080px | `--space-page-x: min(10vw, 135px)`, `--width-wide: 1350px` | Width includes the gutter: 1350 − 2 × 135 = 1080. Matches the live margins at every width measured |
 | Training copy: 849px column | `--width-prose: 1119px` | 849 + 2 × 135. The extra inset on phones is dropped |
 | Hero top padding: 252px home, 170px Training; 25px below the title | `--space-hero-lg`, `--space-hero`, `--space-hero-b` | Same at every width. Includes the header, which overlays the photo |
 
-Breakpoints are the Divi set used by the reference: 480, 768, **981** (nav swap and column stacking) and 1350px. The services go 1 → 2 (768) → 4 (981) columns.
+Breakpoints are the Divi set used by the reference: 480, 768, **981** (nav swap and column stacking) and 1350px. The services go 1 → 2 (981) columns (D40).
 
 ## 5. Header geometry
 

@@ -4,8 +4,7 @@
  *
  * Appears after roughly one viewport of scroll, bottom-right, styled as the
  * site's pill button. The arrow is the shared CSS-drawn ArrowCircle,
- * `aria-hidden`, with the accessible name on the button — no icon library and
- * no drawn SVG, per the locked stack.
+ * `aria-hidden`, with the accessible name on the button (D13).
  *
  * While away it is `visibility: hidden`, so it leaves the tab order rather
  * than lurking in it off-screen. Scrolling is smooth normally and instant
@@ -21,7 +20,7 @@ import ArrowCircle from '../content/ArrowCircle.astro';
 
 <site-to-top>
   <button type="button" class="to-top is-away" aria-label={label}>
-    <ArrowCircle direction="up" size="md" />
+    <ArrowCircle direction="up" />
   </button>
 </site-to-top>
 

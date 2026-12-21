@@ -3,9 +3,10 @@
  * Document shell: head, fonts, chrome, page slot.
  *
  * `<title>` strings are the live site's own (docs/plan.md §5). The live site
- * has no meta descriptions, so there are none here.
+ * has no meta descriptions; these are sentences from the page itself
+ * (CLAUDE.md D41).
  */
-import { Font } from 'astro:assets';
+import { Font, getImage } from 'astro:assets';
 import '../styles/global.css';
 
 import StickyHeader from '../components/chrome/StickyHeader.astro';
@@ -13,6 +14,7 @@ import SiteHeader from '../components/chrome/SiteHeader.astro';
 import SiteFooter from '../components/chrome/SiteFooter.astro';
 import BackToTop from '../components/chrome/BackToTop.astro';
 
+import { PHOTO_QUALITY } from '../data/images';
 import { SITE_NAME, SITE_LOCALE, navItems, copyright, MENU_LABEL, TOP_LABEL } from '../data/site';
 
 interface Props {
@@ -20,11 +22,28 @@ interface Props {
   title: string;
   /** Canonical path, with leading and trailing slashes. */
   path: string;
+  /** A sentence or two, word for word from the page, under 160 characters. */
+  description: string;
+  /** Picture for link previews. `wide` crops it to 1200 x 630; otherwise it is square. */
+  shareImage: { src: ImageMetadata; alt: string; wide?: boolean };
+  /** schema.org data for this page, if any. */
+  jsonLd?: Record<string, unknown>;
 }
 
-const { title, path } = Astro.props;
+const { title, path, description, shareImage, jsonLd } = Astro.props;
 
 const canonical = new URL(path, Astro.site).href;
+
+// JPEG, because not every link preview accepts WebP.
+const share = await getImage({
+  src: shareImage.src,
+  width: 1200,
+  height: shareImage.wide ? 630 : 1200,
+  fit: 'cover',
+  format: 'jpg',
+  quality: PHOTO_QUALITY,
+});
+const shareUrl = new URL(share.src, Astro.site).href;
 ---
 
 <!doctype html>
@@ -33,15 +52,28 @@ const canonical = new URL(path, Astro.site).href;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
+    <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_GB" />
     <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:image" content={shareUrl} />
+    <meta property="og:image:width" content={String(share.attributes.width)} />
+    <meta property="og:image:height" content={String(share.attributes.height)} />
+    {shareImage.alt && <meta property="og:image:alt" content={shareImage.alt} />}
+    <meta name="twitter:card" content={shareImage.wide ? 'summary_large_image' : 'summary'} />
     <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={shareUrl} />
+    {
+      jsonLd && (
+        <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />
+      )
+    }
 
     {/* Derived from the feathers in the logo; the live site has none (D6, D28). */}
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />

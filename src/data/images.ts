@@ -17,6 +17,14 @@ import richardAgnew from '../assets/images/Richard-Agnew-Testimonial-500x450px.j
 import ruthHallam from '../assets/images/Ruth_Hallam-Testimonial-500x450px.jpg';
 import solutionsAcademy from '../assets/images/SolutionsAcademyCertifiedCoachSupervisor.png';
 
+/**
+ * WebP quality for photographs; the flat-coloured logo and badges use 80. Set on
+ * each image rather than in astro.config.mjs, because Astro's image cache does
+ * not notice a change there.
+ */
+export const PHOTO_QUALITY = 75;
+export const GRAPHIC_QUALITY = 80;
+
 export const images = {
   headshot: {
     src: headshot,

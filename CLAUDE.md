@@ -9,7 +9,7 @@
 - Astro, latest stable, static output only.
 - Tailwind CSS, latest stable, CSS-first config. Default colour palette removed; only semantic tokens (bg, surface, fg, muted, accent, border, etc.) and font tokens defined as CSS variables. No raw hex values in components.
 - Google Fonts fetched at build time and served locally (Astro's built-in fonts feature if stable, else Fontsource). No runtime calls to Google.
-- Icons: minimal or none. Ask before adding any icon library. Never hand-draw SVG icons.
+- Icons: only Phosphor SVG files copied into `src/assets/icons/` (D39, docs/icons.md). Ask before adding any other icon library. Never hand-draw SVG icons.
 - Blog posts in an Astro content collection (Markdown). Pages as .astro files built from reusable section components.
 - Markdown: GFM stays on. Problems in the content are fixed with narrowly scoped plugins (as `src/lib/markdown-fixes.mjs` does in the reference), never by turning GFM off.
 - No JS framework. Any interactivity is a small vanilla custom element.
@@ -59,20 +59,24 @@ Decided in planning, 2026-12-20. D26 to D34 are Joel's answers to the questions 
 - **D22. Page width.** The gutter is `min(10vw, 135px)` and the content at most 1080px, which is the live site's 80% rule at every width.
 - **D23. No Markdown.** The site has no posts, so there is no content collection. D2 applies only to dropping empty paragraphs and stray trailing line breaks.
 - **D24. Verification** [D24]. `npm run build` then `npm run verify-text` after every build; the script's EXPECTED list names every deliberate text difference and nothing else.
-- **D25. Dormant decision.** D12 (no outlined cards) applies only if such elements are added. D14 is in use: see D27.
+- **D25. Dormant decisions.** None. D12 is in use since the service cards (D40); D14 since the footer line (D27).
 - **D26. Contact form** [D19] *(new visible text, approved)*. An OpenSendForm form goes in "Let’s Talk", under the contact sentence (D36, D37): labels "Name", "Email Address", "Message", "Submit", no new heading, `osf.js` deferred and loaded only on the homepage. Built from Abi's snippet (D35). Never use another site's form key.
 - **D27. Footer line** *(new visible text, approved)*. "© [year] Abi Boughton-Thomas" in the dark bar, year from D14. Nothing else and no credit line. Below 981px the footer reserves the back-to-top button's height (D13).
 - **D28. Favicon source** (applies D6). The two feathers from `Abi-logo-arrows_only-512px.gif`, centred on a square. Made by `npm run make-favicon`.
 - **D29. Share widgets dropped** *(visible text removed, approved)*. No share sidebar, "Pin It" button or Leaflet request.
-- **D30. Testimonial links** stay verbatim, including the wrong ones (ISSUES.md #1 to #3), until Abi sends the right addresses.
+- **D30. Testimonial links** *(changed by Joel, 2026-12-21)*. Ruth Hallam, Mark Collins and Sarah Wolfe are plain text: their links wrongly went to Richard Agnew's site (ISSUES.md #1). Richard Agnew's and John Turner's links stay verbatim (ISSUES.md #2, #3).
 - **D31. Reading measure** [D34, adapted] *(scoped exception to rule 4)*. The homepage introduction and the testimonials are capped at `--measure-reading` (68ch), left-aligned. ss_homepage's D33 (heading face) does not apply.
 - **D32. Hero titles** (applies D4) *(scoped exception to rule 4)*. Home: white title over a gradient of 25% black that fades out above it. Training: `--color-heading` title, no shadow, on the washed photo.
-- **D33. LinkedIn menu mark.** "in" in a rounded square, CSS only and `aria-hidden`; the link's accessible name is "LinkedIn".
-- **D34. Service marks** [D28, D35]. One mark for all four service lists: the CSS-drawn arrow in a maroon ring (`ArrowCircle`, `tone="outlined"`).
+- **D33. LinkedIn menu icon** *(changed by Joel, 2026-12-21)*. Phosphor's `linkedin-logo-fill` (D39), `aria-hidden`; the link's accessible name is "LinkedIn" and its tap target at least 44px.
+- **D34. Service marks.** Replaced by D40. `ArrowCircle` is now only the back-to-top button's (D13).
 - **D35. Contact form build** (applies D26) [D19, D25, D26, D32]. The key is the one in `docs/form-snippet.html` (ending e43b). The form sends `name`, `email` and `message`, plus the `_osf_hp` honeypot; the snippet has no `name` field, so it is added as ss_homepage sends it. The button reads "Submit", not the snippet's "Send". All three fields are required. Placeholders show the labels, with a visually hidden `<label>` each. Fields are stacked and left-aligned in the right-hand column. `ContactForm` carries the `osf.js` tag and imports `src/styles/osf.css`, so only the homepage loads them. No reCAPTCHA; status messages and Turnstile come from the service.
 - **D36. Contact sentence** (applies D4, D26) *(changed visible text, approved)*. Joel, 2026-12-20: sentence updated now the form works. In "Let’s Talk", "Contact me directly on LinkedIn." reads "Contact me using the form below or directly on LinkedIn." "LinkedIn" links to the same URL as the former "LinkedIn contact" button (D37). The link is underlined, in `--color-link-on-sunken`.
 - **D37. "LinkedIn contact" button removed** (applies D36) *(visible text removed, approved)*. Joel, 2026-12-20: button removed, the sentence links to LinkedIn. The form follows the sentence. `Button` is now only the form's "Submit".
 - **D38. Footer credit** (changes D27) *(new visible text, approved)*. Joel, 2026-12-20: footer credit, linked to Joel's LinkedIn. The footer line ends " | web services Joel Marks"; "Joel Marks" links to `https://www.linkedin.com/in/joelbmarks/` in a new tab, white, underlined on hover.
+- **D39. Icon library.** Joel, 2026-12-21: Phosphor (MIT). Files are copied from `@phosphor-icons/core`, which is then uninstalled, and inlined as Astro SVG components. No icon font, no client JavaScript. Every icon is listed in docs/icons.md.
+- **D40. Service cards** (applies D12) *(scoped exception to rule 4)*. Joel, 2026-12-21: the four service lists are equal outlined cards, 2x2 from 981px and one column below. One icon beside each heading, a plain bullet list under it. `ServiceCard`, sized by `--size-card-icon`, `--size-card-border` and `--space-card`.
+- **D41. Search and sharing metadata** (applies D5). Joel, 2026-12-21; head only, nothing visible. Each page has a `description` made only of sentences on that page, word for word, under 160 characters. Link previews use the headshot (Home, About) or the mountains photo (Training), as JPEG. The homepage carries JSON-LD (`WebSite`, `Person`) with only the name, URL, LinkedIn URL and the "Services" list. `public/robots.txt` points to `/sitemap.xml`, which `src/pages/sitemap.xml.ts` builds from the page files. The exact texts are in docs/client-signoff.md #15.
+- **D42. Page weight.** Joel, 2026-12-21. Photos are WebP at `PHOTO_QUALITY` (75), the logo and badges at `GRAPHIC_QUALITY` (80), set on each image because Astro's image cache ignores a change in `astro.config.mjs`. Every `srcset` image has `sizes`, and the fallback `src` is never the full-size original. Only the hero is high priority; everything below the header and hero is lazy. Fonts load the `latin` subset only: add `latin-ext` if a published character needs it. Tailwind scans only `src/`.
 
 ## Git workflow
 - All changes are made on a descriptively named branch, never directly on main.
@@ -86,4 +90,5 @@ Decided in planning, 2026-12-20. D26 to D34 are Joel's answers to the questions 
 - docs/design-tokens.md and docs/plan.md: token values, component plan, URL map and open questions
 - docs/alt-text-review.md and docs/client-signoff.md: for the client; drafted in planning, finished during the build
 - reference/: captured HTML, CSS and screenshots of the live site
+- docs/icons.md: icon library, licence, and which icon is used where
 - ISSUES.md: problems found in the source content

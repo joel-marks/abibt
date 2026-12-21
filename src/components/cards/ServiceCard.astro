@@ -1,0 +1,31 @@
+---
+/**
+ * An outlined card: one icon beside the title, and a bullet list below
+ * (CLAUDE.md D12, D40). The icon is decorative. The files come from Phosphor
+ * (docs/icons.md) and are inlined at build time.
+ */
+import type { SvgComponent } from 'astro/types';
+import Prose from '../content/Prose.astro';
+import SectionHeading from '../content/SectionHeading.astro';
+
+interface Props {
+  title: string;
+  icon: SvgComponent;
+  items: string[];
+  headingLevel?: 2 | 3 | 4;
+}
+
+const { title, icon: Icon, items, headingLevel = 3 } = Astro.props;
+---
+
+<div class="min-w-0 rounded border-[length:var(--size-card-border)] border-border bg-surface p-[var(--space-card)]">
+  <div class="mb-3 flex items-center gap-x-3">
+    <Icon class="size-[var(--size-card-icon)] flex-none text-accent" aria-hidden="true" />
+    <SectionHeading level={headingLevel} size="base-lg" class="min-w-0">{title}</SectionHeading>
+  </div>
+  <Prose>
+    <ul>
+      {items.map((item) => <li>{item}</li>)}
+    </ul>
+  </Prose>
+</div>

@@ -3,7 +3,7 @@
 Logged 2026-12-20 during capture. Nothing is fixed (CLAUDE.md rules 1 and 2). Quotes are verbatim.
 
 ## Links
-1. Home testimonials: "Ruth Hallam", "Mark Collins" and "Sarah Wolfe" all link to http://richardagnew.co.uk, Richard Agnew's site. Looks like a copy-paste error.
+1. Home testimonials: "Ruth Hallam", "Mark Collins" and "Sarah Wolfe" all link to http://richardagnew.co.uk, Richard Agnew's site. Looks like a copy-paste error. **Resolved 2026-12-21 at Joel's request:** the three names are now plain text (CLAUDE.md D30).
 2. "John Turner" links to https://simplyorganise.co.uk/, which presents a self-signed certificate (browsers will warn); over http it returns 404.
 3. "Richard Agnew" links to http, not https (it redirects).
 4. The "Contact" menu item links to `http://abiboughtonthomas.com#contact` (http, no slash). The Training page link uses `https://abiboughtonthomas.com/#contact`.
@@ -35,7 +35,7 @@ Logged 2026-12-20 during capture. Nothing is fixed (CLAUDE.md rules 1 and 2). Qu
 22. Homepage has two `<h1>`s (hero and "Let’s Talk").
 23. The LinkedIn menu item is an icon with no accessible name.
 24. Content images, including the two accreditation badges, have empty alt text.
-25. No favicon (`/favicon.ico` returns an empty 200) and no meta description on any page.
+25. No favicon (`/favicon.ico` returns an empty 200) and no meta description on any page. Descriptions added 2026-12-21 (docs/client-signoff.md #15).
 26. Below 981px the header is not sticky; it scrolls away with the page.
 27. Mark Collins and Sarah Wolfe have generic avatar illustrations, not photos.
 28. Four category archives are reachable but empty (docs/inventory.md).
@@ -44,5 +44,5 @@ Logged 2026-12-20 during capture. Nothing is fixed (CLAUDE.md rules 1 and 2). Qu
 ## Found or decided during the build (2026-12-20)
 30. Colours changed for contrast, in case the client wants them back (CLAUDE.md D4, D19, D32): the Training link, the Training title, and the darker photo behind the homepage title. See docs/client-signoff.md #5 and #6.
 31. The favicon (the logo's feathers) is new; the live site has none (#25). See docs/client-signoff.md #13.
-32. The pages announce a large preview image to social networks (`twitter:card`), but none is named. Copied as it was.
+32. The pages announce a large preview image to social networks (`twitter:card`), but none is named. Copied as it was at first; since 2026-12-21 each page names one (CLAUDE.md D41).
 33. A contact form has been added (CLAUDE.md D26, D35), which answers #20. The site has no privacy notice; one is recommended (docs/client-signoff.md #3).

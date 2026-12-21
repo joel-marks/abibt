@@ -11,7 +11,12 @@ import TextImageSection from '../components/content/TextImageSection.astro';
 import { images } from '../data/images';
 ---
 
-<BaseLayout title="About Me | Abi Boughton-Thomas" path="/about/">
+<BaseLayout
+  title="About Me | Abi Boughton-Thomas"
+  path="/about/"
+  description="I’m fascinated by all our ways of knowing – what happens when we listen to our emotions, intuition, sensations."
+  shareImage={images.headshot}
+>
   <TextImageSection
     heading="About Me"
     headingLevel={1}

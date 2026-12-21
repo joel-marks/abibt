@@ -4,6 +4,7 @@
  * Below 981px the image comes after the text, which is how the live site stacks.
  */
 import { Image } from 'astro:assets';
+import { PHOTO_QUALITY } from '../../data/images';
 import Section, { type Background } from '../layout/Section.astro';
 import Row from '../layout/Row.astro';
 import Col from '../layout/Col.astro';
@@ -40,7 +41,8 @@ const {
 const picture = {
   src: image,
   alt: imageAlt,
-  widths: [480, 768, imageWidth * 2].filter((w) => w < image.width).concat(image.width),
+  widths: [360, 480, 768, imageWidth * 2].filter((w) => w < image.width).concat(image.width),
+  quality: PHOTO_QUALITY,
   sizes: `(min-width: 981px) ${imageWidth}px, 80vw`,
   class: 'mx-auto rounded shadow-soft',
 };

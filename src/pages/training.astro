@@ -12,7 +12,12 @@ import { images } from '../data/images';
 import { CONTACT_PATH } from '../data/site';
 ---
 
-<BaseLayout title="Training | Abi Boughton-Thomas" path="/training/">
+<BaseLayout
+  title="Training | Abi Boughton-Thomas"
+  path="/training/"
+  description="Delivered by face to face or by Zoom and tailored for your organisation’s needs. Contact me today to find out how I can help your team."
+  shareImage={{ ...images.mountains, wide: true }}
+>
   <Hero title="Training" image={images.mountains.src} treatment="wash" />
 
   <Section width="prose">
