@@ -102,7 +102,7 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 
 ### 19. Services in four boxes
 
-**What changed:** Your four service lists ("Increase your self knowledge", "Feel better, now", "Kickstart something exciting" and "Services") are now in four equal outlined boxes, two by two on a computer and one above the other on a phone. They used to be four narrow columns. Every word is the same and in the same order.
+**What changed:** Your four service lists ("Increase your self knowledge", "Feel better, now", "Kickstart something exciting" and "Services") are now in four equal outlined boxes with a soft shadow, two by two on a computer and one above the other on a phone. They used to be four narrow columns. Every word is the same and in the same order.
 
 **Why:** The narrow columns broke the lines often and were hard to scan.
 

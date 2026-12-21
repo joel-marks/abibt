@@ -18,7 +18,7 @@ interface Props {
 const { title, icon: Icon, items, headingLevel = 3 } = Astro.props;
 ---
 
-<div class="min-w-0 rounded border-[length:var(--size-card-border)] border-border bg-surface p-[var(--space-card)]">
+<div class="min-w-0 rounded border-[length:var(--size-card-border)] border-border bg-surface p-[var(--space-card)] shadow-card">
   <div class="mb-3 flex items-center gap-x-3">
     <Icon class="size-[var(--size-card-icon)] flex-none text-accent" aria-hidden="true" />
     <SectionHeading level={headingLevel} size="base-lg" class="min-w-0">{title}</SectionHeading>
