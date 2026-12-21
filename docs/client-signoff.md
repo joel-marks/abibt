@@ -116,6 +116,12 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 
 **Approved / Revert:** ______________________
 
+### 21. Wider contact form
+
+**What changed:** On a computer, the text and form in "Let’s Talk" now take two thirds of the width, and the heading and your photo one third. They used to be half each.
+
+**Approved / Revert:** ______________________
+
 ## Getting around
 
 ### 10. The menu stays on screen on phones
