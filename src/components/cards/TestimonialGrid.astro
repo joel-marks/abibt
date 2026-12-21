@@ -1,30 +1,99 @@
 ---
-/** Testimonials in columns, stacking to one column at ≤980px. */
+/**
+ * Five testimonials packed to take little height (CLAUDE.md D43). The first
+ * three are short and the last two long, so:
+ *
+ *   phones    a row to swipe, the first two sharing a slide. The next slide
+ *             shows at the edge.
+ *   768px     two columns: the first two beside the third, then the long pair.
+ *   1200px    the short three side by side, each as wide as its length needs,
+ *             then the long pair.
+ *
+ * The order on screen is the order in the HTML at every width.
+ */
 import TestimonialCard, { type Testimonial } from './TestimonialCard.astro';
 
 interface Props {
-  items: Testimonial[];
-  columns?: number;
-  class?: string;
+  items: [Testimonial, Testimonial, Testimonial, Testimonial, Testimonial];
 }
 
-const { items, columns = 1, class: className } = Astro.props;
+const [first, second, ...rest] = Astro.props.items;
 ---
 
-<div
-  class:list={[
-    'testimonial-grid grid grid-cols-1 gap-x-[var(--space-col-x)] gap-y-[var(--space-testimonial-y)]',
-    className,
-  ]}
-  style={`--grid-cols: repeat(${columns}, minmax(0, 1fr))`}
->
-  {items.map((item) => <TestimonialCard {...item} />)}
+<div class="cards">
+  <div class="pair">
+    <TestimonialCard {...first} />
+    <TestimonialCard {...second} />
+  </div>
+  {rest.map((item) => <TestimonialCard {...item} />)}
 </div>
 
 <style>
-  @media (min-width: 981px) {
-    .testimonial-grid {
-      grid-template-columns: var(--grid-cols);
+  .cards {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-cards);
+    /* Out to the window's edges, with room for the shadows inside the scroller. */
+    margin-inline: calc(-1 * var(--space-page-x));
+    padding: 0 var(--space-page-x) var(--space-module);
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--space-page-x);
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-accent-soft) transparent;
+  }
+
+  .cards > :global(*) {
+    flex: 0 0 min(94%, var(--size-slide));
+    scroll-snap-align: start;
+  }
+
+  .pair {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-cards);
+  }
+
+  @media (min-width: 768px) {
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: stretch;
+      margin-inline: 0;
+      padding: 0;
+      overflow: visible;
+    }
+
+    /* The second card stretches, so that both columns end level. */
+    .pair > :global(:last-child) {
+      flex-grow: 1;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .cards {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+    }
+
+    .cards > :global(*) {
+      grid-column: span 6;
+    }
+
+    .pair {
+      display: contents;
+    }
+
+    .pair > :global(:first-child) {
+      grid-column: span 4;
+    }
+
+    .pair > :global(:last-child) {
+      grid-column: span 3;
+    }
+
+    .pair + :global(*) {
+      grid-column: span 5;
     }
   }
 </style>

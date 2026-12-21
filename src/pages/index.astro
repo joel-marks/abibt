@@ -3,6 +3,7 @@
  * Home.
  */
 import { Image } from 'astro:assets';
+import type { ComponentProps } from 'astro/types';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Col from '../components/layout/Col.astro';
 import Row from '../components/layout/Row.astro';
@@ -22,7 +23,7 @@ import RocketLaunch from '../assets/icons/rocket-launch.svg';
 import { images, PHOTO_QUALITY } from '../data/images';
 import { LINKEDIN_CONTACT_URL, LINKEDIN_NAV_URL, SITE_NAME } from '../data/site';
 
-const shortTestimonials = [
+const testimonials: ComponentProps<typeof TestimonialGrid>['items'] = [
   {
     quote: [
       'I approached Abi to help work through some difficult business decision-making. She helped clarify things to make the decision incredibly simple. She has been a pleasure to work with. Her approach is organised and methodical, but she’s also very kind and supportive. Utterly reliable and professional, I wholeheartedly recommend her.',
@@ -38,12 +39,8 @@ const shortTestimonials = [
       'Thank you so much!',
     ],
     attribution: 'John Turner',
-    href: 'https://simplyorganise.co.uk/',
     image: images.johnTurner,
   },
-];
-
-const longTestimonials = [
   {
     quote: [
       'I was feeling thoroughly overwhelmed when I started working with Abi. Life was busy, work was busy, I was running around all the time but getting nowhere! Abi helped me to stop and breathe; to focus on what is really important and to set new priorities and boundaries. I now have a plan and the confidence to stick to it… and to say ‘no’ when something doesn’t fit. Life is still hectic, but Abi has helped me to develop the skills and confidence to deal with it more calmly and with good humour. It sounds trite but she has honestly changed my life.',
@@ -174,8 +171,9 @@ const jsonLd = {
   </Section>
 
   <Section background="warm">
-    <TestimonialGrid items={shortTestimonials} columns={2} class="mb-[var(--space-testimonial-y)]" />
-    <TestimonialGrid items={longTestimonials} />
+    {/* For screen readers and search engines only (D43). */}
+    <h2 class="sr-only">Testimonials</h2>
+    <TestimonialGrid items={testimonials} />
   </Section>
 
   <Section id="services">

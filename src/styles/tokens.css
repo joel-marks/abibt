@@ -49,7 +49,8 @@
   --text-base-lg--line-height: 1.2;
   --text-body: 16px;
   --text-body--line-height: 1.7;
-  --leading-quote: 1.5;
+  --text-quote: 15px;
+  --text-quote--line-height: 1.6;
   --text-nav: 15px;
   --text-nav--line-height: 1;
   --text-button: 20px;
@@ -106,6 +107,8 @@
   --space-nav-x-sm: 8px;
   --space-nav-underline-offset: 8px;
   --space-card: clamp(20px, 5vw, 30px);
+  --space-card-sm: 22px;
+  --space-cards: 20px;
   --space-float: 20px;
   /* Photo above a hero title; includes the header, which lies over the photo.
    * `fade` is the part of it in which the home scrim fades in. */
@@ -120,7 +123,10 @@
   --width-prose: 1119px;
   /* Reading measure (CLAUDE.md D31), in ch of the 16px body face. */
   --measure-reading: 68ch;
-  --size-portrait: 90px;
+  /* Testimonials (CLAUDE.md D43). A slide is one card in the row on phones. */
+  --size-portrait: 52px;
+  --size-quote-mark: 28px;
+  --size-slide: 440px;
   --size-portrait-lg: 28%;
   --size-badge: 90%;
   /* Service cards (CLAUDE.md D40). */
@@ -154,6 +160,7 @@
 
   /* Shadows */
   --shadow-soft: 0 12px 18px -6px rgb(0 0 0 / 0.3);
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.05), 0 10px 24px -14px rgb(0 0 0 / 0.25);
   --shadow-portrait: inset 0 0 3px rgb(0 0 0 / 0.3);
   --shadow-nav: none;
   --shadow-nav-scrolled: 0 1px 2px rgb(0 0 0 / 0.06), 0 12px 28px -12px rgb(0 0 0 / 0.20);
