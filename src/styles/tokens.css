@@ -189,6 +189,8 @@
     --size-header: 113px;
     --size-header-compact: 53px;
     --size-logo-h: 74px;
+    /* The contact column is a third wide here (D44); this keeps the photo's size. */
+    --size-portrait-lg: 42%;
   }
 }
 
