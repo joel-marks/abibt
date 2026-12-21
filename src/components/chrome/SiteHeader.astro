@@ -31,7 +31,10 @@ const { nav, currentPath, menuLabel } = Astro.props;
       <PrimaryNav items={nav} currentPath={currentPath} layout="bar" />
     </nav>
 
-    <MobileNav items={nav} currentPath={currentPath} label={menuLabel} barHref={CONTACT_PATH} />
+    {/* Only one of the two navs is ever displayed, so they share a name. */}
+    <nav aria-label="Primary" class="lg:hidden">
+      <MobileNav items={nav} currentPath={currentPath} label={menuLabel} barHref={CONTACT_PATH} />
+    </nav>
   </div>
 </Container>
 

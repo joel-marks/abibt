@@ -20,7 +20,7 @@ import Heart from '../assets/icons/heart.svg';
 import RocketLaunch from '../assets/icons/rocket-launch.svg';
 
 import { images } from '../data/images';
-import { LINKEDIN_CONTACT_URL } from '../data/site';
+import { LINKEDIN_CONTACT_URL, LINKEDIN_NAV_URL, SITE_NAME } from '../data/site';
 
 const shortTestimonials = [
   {
@@ -118,9 +118,41 @@ const services = [
     ],
   },
 ];
+
+/* Only facts already on the site: name, addresses and the "Services" list (D41). */
+const home = Astro.site!.href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${home}#website`,
+      url: home,
+      name: SITE_NAME,
+      inLanguage: 'en-GB',
+      publisher: { '@id': `${home}#person` },
+    },
+    {
+      '@type': 'Person',
+      '@id': `${home}#person`,
+      name: SITE_NAME,
+      url: home,
+      sameAs: [LINKEDIN_NAV_URL],
+      makesOffer: services
+        .find((service) => service.title === 'Services')!
+        .items.map((name) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name } })),
+    },
+  ],
+};
 ---
 
-<BaseLayout title="Abi Boughton-Thomas | Solution Focused coaching and supervision" path="/">
+<BaseLayout
+  title="Abi Boughton-Thomas | Solution Focused coaching and supervision"
+  path="/"
+  description="I can show you a range of straightforward, researched techniques for reducing anxiety to free up your best thinking. Come talk to me about crafting your life."
+  shareImage={images.headshot}
+  jsonLd={jsonLd}
+>
   <Hero
     title="Coaching and coach supervision for personal and professional growth"
     image={images.birds.src}

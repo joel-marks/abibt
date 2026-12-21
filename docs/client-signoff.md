@@ -160,7 +160,21 @@ Richard Agnew's own link stays. So does John Turner's, to https://simplyorganise
 
 ### 15. Descriptions for search engines
 
-No page has the short summary that Google can show under a search result. Nothing has been added, because it would be new wording. If you would like some, Joel can add them.
+**What changed:** Nothing you can see on the pages. The old site had no summary for Google to show under a search result, so each page now has one. Every sentence is copied word for word from the same page:
+
+- **Home:** "I can show you a range of straightforward, researched techniques for reducing anxiety to free up your best thinking. Come talk to me about crafting your life."
+- **About:** "I’m fascinated by all our ways of knowing – what happens when we listen to our emotions, intuition, sensations."
+- **Training:** "Delivered by face to face or by Zoom and tailored for your organisation’s needs. Contact me today to find out how I can help your team."
+
+Also added, all hidden from visitors:
+
+- **Link previews.** When someone shares a page, for example on LinkedIn, the preview shows the page's title, the description above and a picture: your black and white photo for Home and About, the mountains for Training.
+- **Facts for search engines**, on Home only: your name, the site's address, your LinkedIn address, and the five items in your "Services" list.
+- **A list of the site's three pages** (sitemap.xml), and a file telling search engines where to find it (robots.txt).
+
+**Question:** Are you happy with the three descriptions, or would you like to write your own?
+
+**Approved / Revert:** ______________________
 
 ---
 
