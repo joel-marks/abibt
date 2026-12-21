@@ -1,9 +1,10 @@
 ---
 /**
- * A testimonial: round portrait left of the quote, above it on phones, with
- * the name in bold underneath, linked if there is an address (CLAUDE.md D30).
+ * A testimonial on a white card: the quote, then a small round portrait beside
+ * the name, linked if there is an address (CLAUDE.md D30, D43).
  */
 import { Image } from 'astro:assets';
+import Quotes from '../../assets/icons/quotes-fill.svg';
 import { PHOTO_QUALITY } from '../../data/images';
 
 export interface Testimonial {
@@ -19,17 +20,17 @@ type Props = Testimonial;
 const { quote, attribution, href, image } = Astro.props;
 ---
 
-<figure class="m-0 grid grid-cols-1 gap-[var(--space-module)] md:grid-cols-[var(--size-portrait)_1fr]">
-  <div class="portrait">
-    <Image src={image.src} alt={image.alt} width={90} height={90} fit="cover" densities={[1, 2, 3]} quality={PHOTO_QUALITY} />
-  </div>
-  <div class="max-w-[var(--measure-reading)]">
-    <blockquote class="m-0">
-      <p class="m-0 leading-[var(--leading-quote)]">
-        {quote.map((line, i) => <Fragment>{i > 0 && <br />}{line}</Fragment>)}
-      </p>
-    </blockquote>
-    <figcaption class="mt-[var(--space-module)] leading-[var(--leading-quote)] font-bold">
+<figure class="card m-0 flex flex-col gap-4 rounded bg-surface p-[var(--space-card-sm)]">
+  <blockquote class="m-0">
+    <p class="m-0 text-quote">
+      {quote.map((line, i) => <Fragment>{i > 0 && <br />}{line}</Fragment>)}
+    </p>
+  </blockquote>
+  <figcaption class="mt-auto flex items-center gap-3 font-bold">
+    <div class="portrait">
+      <Image src={image.src} alt={image.alt} width={52} height={52} fit="cover" densities={[1, 2, 3]} quality={PHOTO_QUALITY} />
+    </div>
+    <span class="min-w-0">
       {
         href ? (
           <a href={href} target="_blank" rel="noopener" class="text-fg no-underline hover:underline">{attribution}</a>
@@ -37,15 +38,19 @@ const { quote, attribution, href, image } = Astro.props;
           attribution
         )
       }
-    </figcaption>
-  </div>
+    </span>
+    <Quotes class="ms-auto size-[var(--size-quote-mark)] flex-none text-accent" aria-hidden="true" />
+  </figcaption>
 </figure>
 
 <style>
+  .card {
+    box-shadow: var(--shadow-card);
+  }
+
   .portrait {
     position: relative;
-    justify-self: center;
-    align-self: start;
+    flex: none;
     width: var(--size-portrait);
     height: var(--size-portrait);
     overflow: hidden;

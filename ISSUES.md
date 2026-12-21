@@ -4,7 +4,7 @@ Logged 2026-12-20 during capture. Nothing is fixed (CLAUDE.md rules 1 and 2). Qu
 
 ## Links
 1. Home testimonials: "Ruth Hallam", "Mark Collins" and "Sarah Wolfe" all link to http://richardagnew.co.uk, Richard Agnew's site. Looks like a copy-paste error. **Resolved 2026-12-21 at Joel's request:** the three names are now plain text (CLAUDE.md D30).
-2. "John Turner" links to https://simplyorganise.co.uk/, which presents a self-signed certificate (browsers will warn); over http it returns 404.
+2. "John Turner" links to https://simplyorganise.co.uk/, which presents a self-signed certificate (browsers will warn); over http it returns 404. **Link removed 2026-12-21 at Joel's request** (CLAUDE.md D30).
 3. "Richard Agnew" links to http, not https (it redirects).
 4. The "Contact" menu item links to `http://abiboughtonthomas.com#contact` (http, no slash). The Training page link uses `https://abiboughtonthomas.com/#contact`.
 5. LinkedIn is linked two ways: `https://www.linkedin.com/in/abiboughtonthomas/` (menu) and `https://linkedin.com/in/abiboughtonthomas/` (the contact sentence; on the live site, the "LinkedIn contact" button).

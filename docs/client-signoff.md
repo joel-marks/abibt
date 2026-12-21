@@ -108,6 +108,14 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 
 **Approved / Revert:** ______________________
 
+### 20. Testimonials on cards
+
+**What changed:** The testimonials are now on white cards, side by side: three short ones above two long ones on a computer, two columns on a tablet, and a row to swipe sideways on a phone. The photo is smaller and sits beside the name, under the quote. Every word is the same and in the same order. A hidden heading, "Testimonials", helps screen readers and search engines.
+
+**Why:** The section was very long, with a lot of empty space beside it.
+
+**Approved / Revert:** ______________________
+
 ## Getting around
 
 ### 10. The menu stays on screen on phones
@@ -144,17 +152,18 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 
 ### 14. Testimonial links
 
-**What changed:** Three names no longer have a link, because all three went to Richard Agnew's website by mistake. The names themselves look the same.
+**What changed:** Four names no longer have a link. Three went to Richard Agnew's website by mistake, and John Turner's went to a site that shows a security warning.
 
 | Name | Old address |
 |---|---|
 | Ruth Hallam | http://richardagnew.co.uk |
 | Mark Collins | http://richardagnew.co.uk |
 | Sarah Wolfe | http://richardagnew.co.uk |
+| John Turner | https://simplyorganise.co.uk/ |
 
-Richard Agnew's own link stays. So does John Turner's, to https://simplyorganise.co.uk/, which shows a security warning.
+Richard Agnew's own link stays.
 
-**Questions:** If you have the right addresses for the three names, please send them. Should John Turner's link stay?
+**Question:** If you have the right addresses for these four, please send them.
 
 **Answer:** ______________________
 
