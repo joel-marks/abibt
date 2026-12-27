@@ -67,6 +67,8 @@ const EXPECTED = {
     { text: 'Email Address', count: 1, pages: ['home'] },
     { text: 'Message', count: 1, pages: ['home'] },
     { text: 'Submit', count: 1, pages: ['home'] },
+    // The embed code's note, removed by its script (D35).
+    { text: 'This form needs JavaScript.', count: 1, pages: ['home'] },
     // The contact sentence, split into three nodes by its link (D36).
     { text: 'Contact me using the form below or directly on', count: 1, pages: ['home'] },
     { text: 'LinkedIn', count: 1, pages: ['home'] },
