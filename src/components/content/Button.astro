@@ -5,17 +5,18 @@
  */
 interface Props {
   type?: 'button' | 'submit';
+  disabled?: boolean;
   class?: string;
 }
 
-const { type = 'button', class: className } = Astro.props;
+const { type = 'button', disabled = false, class: className } = Astro.props;
 
 const button =
   'inline-block rounded-sm border-[length:var(--size-button-border)] border-accent-soft px-5 py-1.5 text-button font-medium text-accent-soft transition-colors duration-[var(--duration-chrome)] hover:bg-accent-wash';
 ---
 
 <div class={className}>
-  <button type={type} class:list={[button, 'cursor-pointer bg-transparent font-body']}>
+  <button type={type} disabled={disabled} class:list={[button, 'cursor-pointer bg-transparent font-body']}>
     <slot />
   </button>
 </div>
