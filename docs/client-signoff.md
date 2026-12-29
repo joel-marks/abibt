@@ -28,7 +28,7 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 
 **Why:** Someone without a LinkedIn account had no way to contact you.
 
-**Privacy notice recommended:** The form collects names and email addresses, and the site has no privacy page, only the short text in item 22. We recommend adding a short one saying what you collect, why, who processes it (OpenSendForm, and Cloudflare for the spam check) and how long you keep it. Nothing has been written for you.
+**Privacy page:** The form collects names and email addresses, and so the site now has a privacy page: see item 24.
 
 **Approved / Revert:** ______________________
 
@@ -75,6 +75,18 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 **What changed:** "Name", "Email Address" and "Message" now stand above the boxes of the form, not inside them. The empty message box shows a hint in grey: "Please use this form to request contact, don’t disclose personal details." It goes away when someone clicks in the box. What visitors type is a little darker than before.
 
 **Why:** The names stay visible while someone types, and the hint asks visitors not to send private details.
+
+**Approved / Revert:** ______________________
+
+### 24. Privacy page *(new wording)*
+
+**What changed:** The site has a short privacy page at /privacy/. The line at the bottom of every page now ends "| Privacy", which links to it. The page is not in the menu.
+
+**What it says:** Who owns the site and is responsible for personal details, that the site sets no cookies and does not track visitors, what happens to a message sent with the contact form, and how to ask about personal details or complain.
+
+**Why:** The contact form collects personal details, so visitors should be able to read what happens to them.
+
+**Please check:** The policy is in your name, and you are responsible for it. Please read the whole page.
 
 **Approved / Revert:** ______________________
 
@@ -203,7 +215,7 @@ Also added, all hidden from visitors:
 
 - **Link previews.** When someone shares a page, for example on LinkedIn, the preview shows the page's title, the description above and a picture: your black and white photo for Home and About, the mountains for Training.
 - **Facts for search engines**, on Home only: your name, the site's address, your LinkedIn address, and the five items in your "Services" list.
-- **A list of the site's three pages** (sitemap.xml), and a file telling search engines where to find it (robots.txt).
+- **A list of the site's pages** (sitemap.xml), and a file telling search engines where to find it (robots.txt).
 
 **Question:** Are you happy with the three descriptions, or would you like to write your own?
 
