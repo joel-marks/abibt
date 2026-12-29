@@ -82,6 +82,9 @@
   /* Contact form (CLAUDE.md D35). The border is the button's maroon, so a
    * field stands out from the grey section; the error red passes AA on it. */
   --color-field: #ffffff;
+  /* Typed text, and the placeholder (D46): 4.6:1 on the field, so do not lighten. */
+  --color-field-fg: #333333;
+  --color-placeholder: #757575;
   --color-border: #8e4b5c;
   --color-error: #b3261e;
   --color-header-scrolled: rgb(255 255 255 / 0.97);

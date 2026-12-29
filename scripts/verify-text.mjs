@@ -62,11 +62,13 @@ const EXPECTED = {
     { text: 'Joel Marks', count: 1 },
     // Hidden heading for screen readers and search engines (D43).
     { text: 'Testimonials', count: 1, pages: ['home'] },
-    // Contact form: hidden field labels and the button (D26, D35).
+    // Contact form: field labels and the button (D26, D46).
     { text: 'Name', count: 1, pages: ['home'] },
     { text: 'Email Address', count: 1, pages: ['home'] },
     { text: 'Message', count: 1, pages: ['home'] },
     { text: 'Submit', count: 1, pages: ['home'] },
+    // The embed code's notice about personal details (D45).
+    { text: 'We will use your details to respond to your message. Our form system normally deletes its copy once the message has been delivered.', count: 1, pages: ['home'] },
     // The embed code's note, removed by its script (D35).
     { text: 'This form needs JavaScript.', count: 1, pages: ['home'] },
     // The contact sentence, split into three nodes by its link (D36).

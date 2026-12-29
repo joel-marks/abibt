@@ -24,11 +24,11 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 
 ### 3. Contact form *(new wording)*
 
-**What changed:** A short form sits under the text in "Let’s Talk". It has three boxes, "Name", "Email Address" and "Message", and a "Submit" button. All three must be filled in. The messages shown after sending, or if something goes wrong, and the spam check are supplied by the form service, OpenSendForm.
+**What changed:** A short form sits under the text in "Let’s Talk". It has three boxes, "Name", "Email Address" and "Message", and a "Submit" button. Items 22 and 23 describe its latest changes. All three must be filled in. The messages shown after sending, or if something goes wrong, and the spam check are supplied by the form service, OpenSendForm.
 
 **Why:** Someone without a LinkedIn account had no way to contact you.
 
-**Privacy notice recommended:** The form collects names and email addresses, and the site has no privacy notice. We recommend adding a short one saying what you collect, why, who processes it (OpenSendForm, and Cloudflare for the spam check) and how long you keep it. Nothing has been written for you.
+**Privacy notice recommended:** The form collects names and email addresses, and the site has no privacy page, only the short text in item 22. We recommend adding a short one saying what you collect, why, who processes it (OpenSendForm, and Cloudflare for the spam check) and how long you keep it. Nothing has been written for you.
 
 **Approved / Revert:** ______________________
 
@@ -57,6 +57,24 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 ### 18. Web services credit in the footer *(new wording)*
 
 **What changed:** The line at the bottom of each page (item 4) now ends "| web services Joel Marks". "Joel Marks" is a link to Joel's LinkedIn page, which opens in a new tab.
+
+**Approved / Revert:** ______________________
+
+### 22. Text about personal details under the form *(new wording)*
+
+**New:** "We will use your details to respond to your message. Our form system normally deletes its copy once the message has been delivered."
+
+**What changed:** This text now stands under the message box. The spam check has its own box under it, and the "Submit" button is now at the right. The spam check starts only when someone uses the form.
+
+**Why:** It comes with the newest version of the form service, and tells visitors what happens to their details.
+
+**Approved / Revert:** ______________________
+
+### 23. Names above the boxes, and a hint in the message box *(new wording)*
+
+**What changed:** "Name", "Email Address" and "Message" now stand above the boxes of the form, not inside them. The empty message box shows a hint in grey: "Please use this form to request contact, don’t disclose personal details." It goes away when someone clicks in the box. What visitors type is a little darker than before.
+
+**Why:** The names stay visible while someone types, and the hint asks visitors not to send private details.
 
 **Approved / Revert:** ______________________
 
