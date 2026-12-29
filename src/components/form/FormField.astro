@@ -1,14 +1,14 @@
 ---
 /**
- * One field: the placeholder is what shows, and a visually hidden label gives
- * it an accessible name (CLAUDE.md D35).
+ * One field with its label above it. A placeholder is only a hint: it goes away
+ * on focus and comes back if the field is left empty (CLAUDE.md D46).
  */
 interface Props {
   type: 'text' | 'email' | 'textarea';
   name: string;
   id: string;
   label: string;
-  placeholder: string;
+  placeholder?: string;
   required?: boolean;
   rows?: number;
   autocomplete?: string;
@@ -18,12 +18,13 @@ const { type, name, id, label, placeholder, required = false, rows = 6, autocomp
 
 const field = [
   'w-full rounded-sm border-[length:var(--size-field-border)] border-border bg-field px-4 py-3',
-  'font-body text-body text-fg placeholder:text-fg',
+  'font-body text-body text-field-fg',
+  'placeholder:text-placeholder placeholder:opacity-100 focus:placeholder:text-transparent',
 ];
 ---
 
 <div>
-  <label for={id} class="sr-only">{label}</label>
+  <label for={id} class="mb-1.5 block font-semibold text-heading">{label}</label>
 
   {
     type === 'textarea' ? (

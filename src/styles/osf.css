@@ -1,47 +1,26 @@
 /*
- * Token styling for what openSendForm renders (CLAUDE.md D35).
+ * Token styling for what openSendForm renders (CLAUDE.md D35, D45).
  *
  * The embed code's starter and osf.js inject their own unlayered styles at
  * runtime, after this file. These rules therefore stay out of any @layer and are
  * scoped under `.contact-form`, ContactForm's wrapper, so they win on
- * specificity. The Turnstile widget's insides are a cross-origin iframe and
- * cannot be styled; only its box is placed here.
+ * specificity. OSF places Turnstile and the button itself; the widget is a
+ * cross-origin iframe and cannot be styled.
  */
 
 .contact-form {
   --osf-error: var(--color-error);
   --osf-radius: var(--radius-sm);
-  --osf-accent: var(--color-accent);
-  --osf-on-accent: var(--color-on-accent);
-  --osf-surface: var(--color-surface);
   --osf-border: var(--color-border);
-  --osf-overlay-bg: var(--color-header-scrolled);
 }
 
-/* Turnstile and the button share a row, left-aligned, and wrap when narrow. The
- * button keeps its own width. */
-.contact-form .osf-row {
-  gap: var(--space-field);
+/* The notice about personal details, and the note shown without JavaScript. */
+.contact-form :is([data-osf-notice] small, [data-osf-note]) {
+  font-size: var(--text-sm);
+  line-height: var(--text-sm--line-height);
 }
 
-.contact-form .osf-row > .osf-cf,
-.contact-form .osf-row > [type='submit'] {
-  flex: 0 0 auto;
-}
-
-/* The starter's messages: a panel when the form cannot connect or send, and a
- * line when it is back. */
-.contact-form .osf-panel {
-  margin: var(--space-field) 0 0;
-  border: var(--size-field-border) solid var(--color-border);
-  padding: calc(var(--spacing) * 4);
-  background: var(--color-surface);
-}
-
-.contact-form .osf-panel p {
-  margin: calc(var(--spacing) * 2) 0 calc(var(--spacing) * 4);
-}
-
+/* The line shown when the connection is back. */
 .contact-form .osf-line {
   margin: var(--space-field) 0 0;
 }
@@ -63,23 +42,13 @@
   margin: calc(var(--spacing) * 2) 0 0;
 }
 
-.contact-form .osf-dialog {
-  border-radius: var(--radius);
-  box-shadow: var(--shadow-float);
-}
-
-.contact-form .osf-submitted {
-  background: var(--color-surface);
-}
-
-.contact-form .osf-dialog h2,
-.contact-form .osf-submitted h2 {
+/* The confirmation, in place of the form. */
+.contact-form .osf-sent h2 {
   font-size: var(--text-2xl);
   line-height: var(--text-2xl--line-height);
 }
 
 /* The same outlined button as components/content/Button.astro. */
-.contact-form .osf-panel :is(button, a),
 .contact-form .osf-btn {
   cursor: pointer;
   border: var(--size-button-border) solid var(--color-accent-soft);

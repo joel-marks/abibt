@@ -238,7 +238,7 @@ Resets, breakpoints, reduced-motion block, arrow and burger tokens are copied fr
 }
 ```
 
-The contact form's tokens (CLAUDE.md D35): `--color-field` `#ffffff`, `--color-border` `#8e4b5c`, `--color-error` `#b3261e`, `--size-field-border` 1px, `--space-field` 16px.
+The contact form's tokens (CLAUDE.md D35): `--color-field` `#ffffff`, `--color-field-fg` `#333333` and `--color-placeholder` `#757575` (D46), `--color-border` `#8e4b5c`, `--color-error` `#b3261e`, `--size-field-border` 1px, `--space-field` 16px.
 
 ## How these were measured
 

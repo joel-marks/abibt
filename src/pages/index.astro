@@ -64,12 +64,12 @@ const testimonials: ComponentProps<typeof TestimonialGrid>['items'] = [
   },
 ];
 
-/* New wording, approved (CLAUDE.md D26). The snippet has no name field; it is
+/* New wording, approved (CLAUDE.md D26, D46). The snippet has no name field; it is
  * added here (D35). */
 const contactFields: Field[] = [
-  { type: 'text', name: 'name', id: 'contact-name', label: 'Name', placeholder: 'Name', required: true, autocomplete: 'name' },
-  { type: 'email', name: 'email', id: 'contact-email', label: 'Email Address', placeholder: 'Email Address', required: true, autocomplete: 'email' },
-  { type: 'textarea', name: 'message', id: 'contact-message', label: 'Message', placeholder: 'Message', required: true },
+  { type: 'text', name: 'name', id: 'contact-name', label: 'Name', required: true, autocomplete: 'name' },
+  { type: 'email', name: 'email', id: 'contact-email', label: 'Email Address', required: true, autocomplete: 'email' },
+  { type: 'textarea', name: 'message', id: 'contact-message', label: 'Message', placeholder: 'Please use this form to request contact, don’t disclose personal details.', required: true },
 ];
 
 const services = [
