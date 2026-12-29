@@ -60,6 +60,9 @@ const EXPECTED = {
     // Copyright line and credit, split into two nodes by the link (D14, D27, D38).
     { text: `© ${new Date().getFullYear()} Abi Boughton-Thomas | web services`, count: 1 },
     { text: 'Joel Marks', count: 1 },
+    // The link to the privacy page, and the separator before it (D47).
+    { text: '|', count: 1 },
+    { text: 'Privacy', count: 1 },
     // Hidden heading for screen readers and search engines (D43).
     { text: 'Testimonials', count: 1, pages: ['home'] },
     // Contact form: field labels and the button (D26, D46).

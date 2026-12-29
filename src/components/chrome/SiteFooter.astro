@@ -1,13 +1,13 @@
 ---
 /**
- * The live site's dark bar, with a copyright line added (CLAUDE.md D14, D27) and a linked credit (D38).
+ * The live site's dark bar, with a copyright line added (CLAUDE.md D14, D27), a linked credit (D38) and the privacy page (D47).
  * The line is the one piece of content the floating back-to-top button can
  * reach, so below 981px the bar reserves the button's height (D13).
  */
 import Container from '../layout/Container.astro';
 
 interface Props {
-  copyright: { lead: string; credit: { text: string; href: string } };
+  copyright: { lead: string; credit: { text: string; href: string }; privacy: { text: string; href: string } };
 }
 
 const { copyright } = Astro.props;
@@ -21,7 +21,10 @@ const { copyright } = Astro.props;
         target="_blank"
         rel="noopener noreferrer"
         class="text-on-accent no-underline hover:underline focus-visible:outline-on-accent"
-      >{copyright.credit.text}</a>
+      >{copyright.credit.text}</a> | <a
+        href={copyright.privacy.href}
+        class="text-on-accent no-underline hover:underline focus-visible:outline-on-accent"
+      >{copyright.privacy.text}</a>
     </p>
   </Container>
 </footer>
